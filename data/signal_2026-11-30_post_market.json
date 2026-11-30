@@ -1,0 +1,57 @@
+{
+  "session": "post_market",
+  "date": "2026-11-30",
+  "timestamp": "23:52 IST",
+  "market_bias": "bullish",
+  "bias_strength": "moderate",
+  "reasoning": {
+    "global_analysis": "All major global indices, including SGX Nifty, Dow, Nasdaq, Nikkei, and Hang Seng, closed with significant positive gains, indicating a strong risk-on sentiment across international markets. This provides a robust bullish backdrop for the Indian equity market for the upcoming session.",
+    "technical_analysis": "Nifty 50 and Bank Nifty both witnessed substantial rallies, closing up over 2% and 2.7% respectively, pushing their RSIs deep into overbought territory (79.54 for Nifty, 81.22 for Bank Nifty). While the system indicates a 'neutral' trend, the strong price action and EMAs catching up to current levels clearly suggest strong short-term upward momentum, albeit with potential for a pullback due to extended overbought conditions.",
+    "options_analysis": "The Put-Call Ratio (PCR) for both Nifty and Bank Nifty stands at a neutral 1.0, indicating a balanced sentiment among options traders. Crucial data points like Max Pain, Call Resistance, and Put Support are reported as zero, which means the options chain is not providing clear directional conviction or the data is insufficient for these specific metrics.",
+    "sentiment_analysis": "FII/DII data for the day is neutral. However, market news highlights Nifty reclaiming 26,000 fueled by foreign buying throughout November, strong IPO activity, and positive analyst recommendations for several stocks. This overall sentiment appears positive, despite the daily FII/DII neutrality, reinforcing a bullish undertone.",
+    "confluence_summary": "The market is experiencing strong bullish momentum driven by robust global cues and significant index gains, pushing RSIs into overbought zones. However, the stated neutral trend, neutral PCR, and high volatility regime suggest caution. This confluence, combined with the extended rally, indicates that while the underlying bias is bullish, a low-risk entry for a fresh directional trade is not present at current levels, warranting a 'NO TRADE' approach for aggressive positions."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 0,
+    "risk_reward": "N/A",
+    "key_levels_to_watch": [
+      "26290.85 (Immediate Resistance)",
+      "26000 (Psychological Support)",
+      "25869.95 (Strong Support)"
+    ],
+    "invalidation": "N/A - No active trade"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 0,
+    "risk_reward": "N/A",
+    "key_levels_to_watch": [
+      "65000 (Psychological Resistance)",
+      "64500 (Immediate Support)",
+      "64000 (Strong Support)"
+    ],
+    "invalidation": "N/A - No active trade"
+  },
+  "what_to_watch": [
+    "Global market sentiment and performance of US/Asian futures overnight and during the day.",
+    "Nifty's ability to sustain above the psychological 26,000 mark and challenge immediate resistance at 26290.85.",
+    "Any signs of profit booking or consolidation given the overbought RSI levels across both indices.",
+    "Fresh options chain build-up for the upcoming expiry, as current data is inconclusive.",
+    "Sustained FII flows, which have been a key driver for the November rally."
+  ],
+  "risk_factors": [
+    "Both Nifty and Bank Nifty are in deeply overbought territory (RSI > 79), increasing the probability of a sharp pullback or consolidation.",
+    "The market is in a 'high_volatility' regime, which can lead to rapid and unpredictable price swings, making aggressive entries risky.",
+    "The 'neutral' trend and PCR, coupled with missing options data, indicate a lack of strong underlying conviction despite the price rally.",
+    "Potential for global market reversal or profit booking after significant gains, which could impact Indian markets."
+  ]
+}

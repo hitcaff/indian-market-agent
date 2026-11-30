@@ -1,56 +1,57 @@
 {
-  "session": "pre_market",
-  "date": "2026-11-28",
-  "timestamp": "01:54 IST",
-  "market_bias": "cautious_bullish",
-  "bias_strength": "weak",
+  "session": "post_market",
+  "date": "2026-11-30",
+  "timestamp": "23:52 IST",
+  "market_bias": "bullish",
+  "bias_strength": "moderate",
   "reasoning": {
-    "global_analysis": "Major global indices (Dow, Nasdaq, Nikkei, Hang Seng) are showing significant strength, indicating a strong positive sentiment across international markets. This bullishness could provide tailwinds for Indian equities, potentially offsetting the negative SGX Nifty print and supporting a 'buy the dip' scenario.",
-    "technical_analysis": "Nifty's RSI is bearish (42.34) and its trend is neutral, suggesting underlying weakness. Conversely, Bank Nifty's RSI is deeply oversold (29.19) with a neutral trend, hinting at a potential bounce or short covering opportunity from any dip. Both indices are currently in a high volatility regime.",
-    "options_analysis": "PCR for both Nifty and Bank Nifty is 1.0 (neutral), and Max Pain/OI data is zero, offering no clear directional cues from the derivatives market. This lack of robust options data reduces overall confluence and makes options analysis inconclusive.",
-    "sentiment_analysis": "FII/DII data is neutral, providing no immediate directional bias. Market news is mixed, with some positive corporate actions and sector-specific recommendations, but no overarching sentiment driver. The 'caution' signal from the market regime suggests prudence, especially given the high volatility.",
-    "confluence_summary": "Despite SGX Nifty indicating a potential gap down, the overwhelming bullishness in global markets, coupled with Bank Nifty's oversold RSI, suggests that any initial weakness might be bought into. However, Nifty's bearish RSI, the high volatility regime, and lack of options data warrant caution, leading to a cautious bullish outlook for potential recovery on dips rather than an aggressive stance."
+    "global_analysis": "All major global indices, including SGX Nifty, Dow, Nasdaq, Nikkei, and Hang Seng, closed with significant positive gains, indicating a strong risk-on sentiment across international markets. This provides a robust bullish backdrop for the Indian equity market for the upcoming session.",
+    "technical_analysis": "Nifty 50 and Bank Nifty both witnessed substantial rallies, closing up over 2% and 2.7% respectively, pushing their RSIs deep into overbought territory (79.54 for Nifty, 81.22 for Bank Nifty). While the system indicates a 'neutral' trend, the strong price action and EMAs catching up to current levels clearly suggest strong short-term upward momentum, albeit with potential for a pullback due to extended overbought conditions.",
+    "options_analysis": "The Put-Call Ratio (PCR) for both Nifty and Bank Nifty stands at a neutral 1.0, indicating a balanced sentiment among options traders. Crucial data points like Max Pain, Call Resistance, and Put Support are reported as zero, which means the options chain is not providing clear directional conviction or the data is insufficient for these specific metrics.",
+    "sentiment_analysis": "FII/DII data for the day is neutral. However, market news highlights Nifty reclaiming 26,000 fueled by foreign buying throughout November, strong IPO activity, and positive analyst recommendations for several stocks. This overall sentiment appears positive, despite the daily FII/DII neutrality, reinforcing a bullish undertone.",
+    "confluence_summary": "The market is experiencing strong bullish momentum driven by robust global cues and significant index gains, pushing RSIs into overbought zones. However, the stated neutral trend, neutral PCR, and high volatility regime suggest caution. This confluence, combined with the extended rally, indicates that while the underlying bias is bullish, a low-risk entry for a fresh directional trade is not present at current levels, warranting a 'NO TRADE' approach for aggressive positions."
   },
   "nifty_trade": {
-    "direction": "LONG",
-    "entry_zone": "25500 - 25550",
-    "stop_loss": 25400,
-    "target_1": 25800,
-    "target_2": 26000,
-    "confidence_pct": 40,
-    "risk_reward": "1:2.2",
+    "direction": "NO TRADE",
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 0,
+    "risk_reward": "N/A",
     "key_levels_to_watch": [
-      "25443 (Strong Support)",
-      "25663 (Immediate Support/Resistance)",
-      "26007 (Resistance)"
+      "26290.85 (Immediate Resistance)",
+      "26000 (Psychological Support)",
+      "25869.95 (Strong Support)"
     ],
-    "invalidation": "Nifty sustaining below 25400 or a significant negative shift in global sentiment."
+    "invalidation": "N/A - No active trade"
   },
   "banknifty_trade": {
-    "direction": "LONG",
-    "entry_zone": "62800 - 62900",
-    "stop_loss": 62600,
-    "target_1": 63300,
-    "target_2": 63600,
-    "confidence_pct": 50,
-    "risk_reward": "1:1.8",
+    "direction": "NO TRADE",
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 0,
+    "risk_reward": "N/A",
     "key_levels_to_watch": [
-      "63000 (Psychological Level)",
-      "62800 (Potential Support from dip)",
-      "63500 (Potential Resistance)"
+      "65000 (Psychological Resistance)",
+      "64500 (Immediate Support)",
+      "64000 (Strong Support)"
     ],
-    "invalidation": "Bank Nifty sustaining below 62600 or a significant negative shift in global sentiment."
+    "invalidation": "N/A - No active trade"
   },
   "what_to_watch": [
-    "Nifty and Bank Nifty opening behavior and price action around key support levels.",
-    "Sustained performance of global markets, especially US and Asian indices, throughout the day.",
-    "Any significant FII/DII flow data released during market hours.",
-    "Price action around the 25663 level for Nifty and 63000 for Bank Nifty."
+    "Global market sentiment and performance of US/Asian futures overnight and during the day.",
+    "Nifty's ability to sustain above the psychological 26,000 mark and challenge immediate resistance at 26290.85.",
+    "Any signs of profit booking or consolidation given the overbought RSI levels across both indices.",
+    "Fresh options chain build-up for the upcoming expiry, as current data is inconclusive.",
+    "Sustained FII flows, which have been a key driver for the November rally."
   ],
   "risk_factors": [
-    "The divergence between SGX Nifty's negative indication and other global markets' strong positive cues could lead to unexpected opening or sustained price action.",
-    "The 'high_volatility' regime implies rapid price swings and increased risk, requiring strict risk management.",
-    "Lack of clear options data reduces conviction and increases uncertainty in market direction.",
-    "Any unforeseen domestic or international news events could quickly alter market sentiment."
+    "Both Nifty and Bank Nifty are in deeply overbought territory (RSI > 79), increasing the probability of a sharp pullback or consolidation.",
+    "The market is in a 'high_volatility' regime, which can lead to rapid and unpredictable price swings, making aggressive entries risky.",
+    "The 'neutral' trend and PCR, coupled with missing options data, indicate a lack of strong underlying conviction despite the price rally.",
+    "Potential for global market reversal or profit booking after significant gains, which could impact Indian markets."
   ]
 }
