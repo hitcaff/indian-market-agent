@@ -1,55 +1,56 @@
 {
-  "session": "pre_market",
+  "session": "post_market",
   "date": "2026-12-01",
-  "timestamp": "06:00 IST",
-  "market_bias": "bullish",
-  "bias_strength": "moderate",
+  "timestamp": "21:54 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global cues are overwhelmingly bullish, with SGX Nifty up over 1% and major Asian and US futures showing strong positive momentum. This robust global sentiment sets the stage for a significant gap-up opening for Indian indices, indicating strong buying interest internationally.",
-    "technical_analysis": "Both Nifty and Bank Nifty are poised for substantial gap-ups, but their RSIs are deep in overbought territory (Nifty 79.54, Bank Nifty 81.22), signaling potential for profit booking or a pause. The stated 'neutral' trend and 'high_volatility' regime with a 'caution' signal from the system suggest that while the opening will be strong, sustainability needs to be monitored closely.",
-    "options_analysis": "The options data provided is largely incomplete, with Max Pain, Call Resistance, and Put Support all at 0. The PCR for both Nifty and Bank Nifty stands at a neutral 1.0, offering no clear directional conviction from the derivatives front at this pre-market stage. This lack of comprehensive options data is a significant gap in assessing immediate market sentiment.",
-    "sentiment_analysis": "FII/DII data is neutral for the previous session. Market news includes positive stock recommendations and India's strong IPO performance, which are generally supportive. However, the system's 'caution' signal and 'high_volatility' regime suggest underlying prudence despite the positive news flow.",
-    "confluence_summary": "While global cues are strongly bullish, indicating a significant gap-up, the internal technicals show both Nifty and Bank Nifty are in overbought zones with a 'neutral' trend and a 'caution' signal. The absence of comprehensive options data further reduces conviction for aggressive directional trades immediately after the open, making a 'NO TRADE' stance prudent until market dynamics clarify post-gap."
+    "global_analysis": "SGX Nifty indicates a potential gap-down opening for Indian markets, but positive US futures and strong Asian markets could provide a floor. The significant surge in crude oil prices is a major concern, potentially fueling inflation and impacting corporate margins. This creates a conflicting global backdrop.",
+    "technical_analysis": "Both Nifty and Bank Nifty closed in the red, with their EMA9 and EMA21 converging at the current price, suggesting a lack of clear short-term trend. Nifty's RSI is neutral, while Bank Nifty's RSI is mildly bullish, but both indices are in a 'ranging' market regime with a 'neutral' trend signal. This indicates consolidation rather than a strong directional move.",
+    "options_analysis": "PCR for both Nifty and Bank Nifty stands at 1.0, indicating a neutral sentiment from the options market. The absence of specific Max Pain, Call Resistance, and Put Support values makes it challenging to derive strong directional cues from the options chain for the upcoming session, limiting conviction.",
+    "sentiment_analysis": "FII/DII data is neutral for the day, offering no clear directional bias from institutional flows. Market news highlights specific stock recommendations and block deals, alongside global market movements like the rise in AI stocks. However, the overall sentiment for the Indian market appears cautious given the Nifty's decline and rising crude oil prices.",
+    "confluence_summary": "The confluence of conflicting global cues, neutral technical indicators, and an absence of strong directional signals from options and FII/DII data points towards a highly uncertain market. The identified 'ranging' regime further reinforces the need for caution, making high-conviction directional trades difficult at this juncture."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "",
-    "stop_loss": null,
-    "target_1": null,
-    "target_2": null,
-    "confidence_pct": 0,
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 60,
     "risk_reward": "N/A",
     "key_levels_to_watch": [
-      "26150 (Open Level)",
-      "26250 (Resistance 2)",
-      "25928 (Resistance 1, potential support)"
+      "25812.68 (Support 1)",
+      "25732.12 (Support 2)",
+      "26025.48 (Resistance 1)",
+      "26157.72 (Resistance 2)"
     ],
     "invalidation": "N/A"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "",
-    "stop_loss": null,
-    "target_1": null,
-    "target_2": null,
-    "confidence_pct": 0,
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 60,
     "risk_reward": "N/A",
     "key_levels_to_watch": [
-      "64787 (Open Level)",
-      "Previous day's close (implied support)"
+      "64168.05 (Current Price)"
     ],
     "invalidation": "N/A"
   },
   "what_to_watch": [
-    "Sustainability of the gap-up opening for both Nifty and Bank Nifty.",
-    "Price action around Nifty's immediate resistance of 26250.03 post-open.",
-    "Fresh FII/DII activity and any significant options chain build-up (OI, PCR changes) after market opens.",
-    "Global market performance during Indian trading hours, especially European markets."
+    "Nifty's opening behavior relative to SGX Nifty and its reaction to immediate support levels (25812, 25732).",
+    "Global market performance, especially US markets overnight and European markets tomorrow, for sustained directional cues.",
+    "Crude oil price movements; continued rise could intensify inflation concerns and weigh on market sentiment.",
+    "FII/DII activity in the upcoming session for any significant institutional flow changes.",
+    "Any fresh geopolitical developments or economic data releases that could impact global or domestic markets."
   ],
   "risk_factors": [
-    "Potential for profit booking after a significant gap-up, especially with overbought RSI levels.",
-    "High volatility regime could lead to sharp reversals or whipsaw movements.",
-    "Lack of comprehensive options data makes it difficult to gauge immediate derivative sentiment.",
-    "The 'neutral' trend and 'caution' signal from the market regime indicate underlying uncertainty despite global positivity."
+    "**Crude Oil Volatility:** The significant jump in crude oil prices poses a substantial risk, potentially fueling inflation and impacting corporate earnings, which could lead to market corrections.",
+    "**Global Divergence:** Conflicting global cues (SGX Nifty down vs. positive US futures) could lead to choppy price action, increased intraday volatility, and difficulty in sustaining any directional move.",
+    "**Ranging Market Whipsaws:** The identified 'ranging' market regime increases the risk of false breakouts and breakdowns, making directional trades challenging and prone to stop-loss hits.",
+    "**Lack of Clear Data:** Neutral FII/DII data and limited options chain insights (Max Pain, OI at 0) reduce overall market visibility and conviction for high-probability directional trades."
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "session": "post_market",
+  "date": "2026-12-01",
+  "timestamp": "21:54 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "SGX Nifty indicates a potential gap-down opening for Indian markets, but positive US futures and strong Asian markets could provide a floor. The significant surge in crude oil prices is a major concern, potentially fueling inflation and impacting corporate margins. This creates a conflicting global backdrop.",
+    "technical_analysis": "Both Nifty and Bank Nifty closed in the red, with their EMA9 and EMA21 converging at the current price, suggesting a lack of clear short-term trend. Nifty's RSI is neutral, while Bank Nifty's RSI is mildly bullish, but both indices are in a 'ranging' market regime with a 'neutral' trend signal. This indicates consolidation rather than a strong directional move.",
+    "options_analysis": "PCR for both Nifty and Bank Nifty stands at 1.0, indicating a neutral sentiment from the options market. The absence of specific Max Pain, Call Resistance, and Put Support values makes it challenging to derive strong directional cues from the options chain for the upcoming session, limiting conviction.",
+    "sentiment_analysis": "FII/DII data is neutral for the day, offering no clear directional bias from institutional flows. Market news highlights specific stock recommendations and block deals, alongside global market movements like the rise in AI stocks. However, the overall sentiment for the Indian market appears cautious given the Nifty's decline and rising crude oil prices.",
+    "confluence_summary": "The confluence of conflicting global cues, neutral technical indicators, and an absence of strong directional signals from options and FII/DII data points towards a highly uncertain market. The identified 'ranging' regime further reinforces the need for caution, making high-conviction directional trades difficult at this juncture."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 60,
+    "risk_reward": "N/A",
+    "key_levels_to_watch": [
+      "25812.68 (Support 1)",
+      "25732.12 (Support 2)",
+      "26025.48 (Resistance 1)",
+      "26157.72 (Resistance 2)"
+    ],
+    "invalidation": "N/A"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "N/A",
+    "stop_loss": "N/A",
+    "target_1": "N/A",
+    "target_2": "N/A",
+    "confidence_pct": 60,
+    "risk_reward": "N/A",
+    "key_levels_to_watch": [
+      "64168.05 (Current Price)"
+    ],
+    "invalidation": "N/A"
+  },
+  "what_to_watch": [
+    "Nifty's opening behavior relative to SGX Nifty and its reaction to immediate support levels (25812, 25732).",
+    "Global market performance, especially US markets overnight and European markets tomorrow, for sustained directional cues.",
+    "Crude oil price movements; continued rise could intensify inflation concerns and weigh on market sentiment.",
+    "FII/DII activity in the upcoming session for any significant institutional flow changes.",
+    "Any fresh geopolitical developments or economic data releases that could impact global or domestic markets."
+  ],
+  "risk_factors": [
+    "**Crude Oil Volatility:** The significant jump in crude oil prices poses a substantial risk, potentially fueling inflation and impacting corporate earnings, which could lead to market corrections.",
+    "**Global Divergence:** Conflicting global cues (SGX Nifty down vs. positive US futures) could lead to choppy price action, increased intraday volatility, and difficulty in sustaining any directional move.",
+    "**Ranging Market Whipsaws:** The identified 'ranging' market regime increases the risk of false breakouts and breakdowns, making directional trades challenging and prone to stop-loss hits.",
+    "**Lack of Clear Data:** Neutral FII/DII data and limited options chain insights (Max Pain, OI at 0) reduce overall market visibility and conviction for high-probability directional trades."
+  ]
+}
