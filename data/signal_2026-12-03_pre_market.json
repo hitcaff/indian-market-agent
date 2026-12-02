@@ -1,0 +1,52 @@
+{
+  "session": "pre_market",
+  "date": "2026-12-03",
+  "timestamp": "03:20 IST",
+  "market_bias": "bearish",
+  "bias_strength": "moderate",
+  "reasoning": {
+    "global_analysis": "Gift Nifty indicates a sharp negative opening down 1.84% following mixed global cues, with tech-heavy Nasdaq futures down 0.69% while Dow futures managed mild gains. Commodity markets show strength in crude oil (+1.30%) and gold (+1.64%), reflecting defensive positioning amid global uncertainty.",
+    "technical_analysis": "Nifty trades near 25,670 with a bearish RSI of 41.76, while Bank Nifty stands at 63,785.55 showing a neutral RSI of 53.86. Both indices are currently in a ranging market regime with an ATR% of 1.17%, suggesting caution despite the gap-down opening indication.",
+    "options_analysis": "PCR for both Nifty and Bank Nifty rests at 1.0, indicating a neutral options stance with balanced open interest. Max Pain and specific strike concentrations require intraday price action confirmation as the weekly expiry unfolds.",
+    "sentiment_analysis": "FII and DII net flows are flat at zero, while news flow highlights defensive gold demand and cautious risk-taking in global markets for 2027. Stock-specific action remains mixed with brokerages recommending select buys like HDFC Bank and Bajaj Finance.",
+    "confluence_summary": "Despite the sharp negative gap indicated by Gift Nifty, the market regime is currently ranging with neutral options data and lack of directional FII confirmation. Given the high-risk environment of a weekly expiry, patience and capital preservation warrant staying on the sidelines until a clear trend emerges."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 40,
+    "risk_reward": "1:1",
+    "key_levels_to_watch": [
+      "25470.92",
+      "25959.13"
+    ],
+    "invalidation": "Sustained break outside the opening range with heavy volume."
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 40,
+    "risk_reward": "1:1",
+    "key_levels_to_watch": [
+      "63000",
+      "64500"
+    ],
+    "invalidation": "Sharp breakdown or breakout from the morning consolidation zone."
+  },
+  "what_to_watch": [
+    "Opening price action relative to Gift Nifty gap-down indication",
+    "Options chain evolution and OI buildup during the first hour",
+    "Intraday support defense around 25,470 for Nifty"
+  ],
+  "risk_factors": [
+    "High volatility associated with Weekly Expiry day",
+    "False breakouts driven by sharp gap-down opening",
+    "Elevated global macro uncertainty"
+  ]
+}
