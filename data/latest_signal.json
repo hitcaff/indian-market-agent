@@ -1,51 +1,51 @@
 {
-  "session": "mid_morning",
+  "session": "post_market",
   "date": "2026-12-02",
-  "timestamp": "11:42 IST",
-  "market_bias": "bearish",
-  "bias_strength": "moderate",
+  "timestamp": "15:06 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global sentiment is weighed down by a significant pullback in US futures, with Nasdaq down nearly 1% and SGX Nifty indicating a negative gap-down opening of over 1%. Asian markets are mixed, showing defensive tendencies alongside a firming crude oil price around $87.15.",
-    "technical_analysis": "Nifty is trading lower by 1.05% at 25,620.10, testing key EMA boundaries with an RSI of 40.22 indicating building bearish momentum. Bank Nifty is similarly down 1.10% at 63,461.90 with neutral-to-weak technical indicators in a defined ranging regime.",
-    "options_analysis": "Options data reflects a neutral PCR of 1.0 with flat inputs for Max Pain and open interest metrics, suggesting an equilibrium state before directional breakout attempts. Immediate support and resistance lines will heavily dictate the next sharp move as options writing remains balanced.",
-    "sentiment_analysis": "Domestic sentiment is cautious, tracking the broader D-Street sell-off triggered by global tech pressures and bond yield movements ahead of upcoming RBI decisions. FII/DII data shows a flat net position, while stock-specific action remains selective.",
-    "confluence_summary": "Despite moderate downward pressure and negative global cues, the technical regime remains classified as ranging with model confidence below the required threshold. Consequently, staying on the sidelines with a NO TRADE stance is the optimal approach until a clearer breakout or exhaustion pattern emerges."
+    "global_analysis": "Global cues remain mixed with a slight negative bias as Gift Nifty trades down 1.15% alongside losses in Nasdaq futures and Hang Seng, while Dow and Nikkei show resilience. Crude oil is ticking higher by nearly 1%, posing a mild macro headwind for domestic equities.",
+    "technical_analysis": "Nifty closed lower at 25,595.30 (-1.15%) with the RSI at a weak 39.49, holding near immediate support levels. Bank Nifty mirrored the weakness, closing down 0.93% at 63,570.25 with a neutral RSI of 50.51, keeping both indices technically range-bound.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, indicating lack of aggressive directional bets from option writers at the close. Max pain and strike concentrations remain non-indicative due to flat positioning data, reflecting consolidation.",
+    "sentiment_analysis": "FII and DII net institutional flows are currently neutral at zero, and macroeconomic sentiment is subdued following currency pressures (Rupee near 93/USD). Markets are also digesting global tributes to Warren Buffett alongside selective stock-specific brokerage updates.",
+    "confluence_summary": "With the market regime classified as ranging, ATR% at 1.17%, and a lack of strong technical or options confluence at the closing bell, no overnight directional carry positions are warranted. Standing aside protects capital until a clearer breakout or trend resumption occurs."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 60,
+    "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25506.72",
-      "25773.67"
+      "25483 support",
+      "25760 resistance"
     ],
-    "invalidation": "Break and sustained trade below 25500 or above 25775"
+    "invalidation": "Persistent breakout above resistance or breakdown below support with volume expansion"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 60,
+    "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "63000",
-      "63800"
+      "63000 psychological support",
+      "64000 resistance"
     ],
-    "invalidation": "Break and sustained trade outside the current morning range"
+    "invalidation": "Clear break out of the current consolidation range"
   },
   "what_to_watch": [
-    "US bond yield movements and Treasury sell-off impact on domestic debt",
-    "Price action around Nifty support at 25,506",
-    "Intraday recovery attempts or continuation of the morning tech-led sell-off"
+    "Overnight US market cues and Nasdaq movement",
+    "USD/INR exchange rate behavior around the 93 mark",
+    "FII/DII cash and derivative provisional flow data"
   ],
   "risk_factors": [
-    "Choppy range-bound action causing whipsaws in derivative contracts",
-    "Sudden intraday reversals driven by European market openings"
+    "Crude oil price volatility affecting domestic inflation expectations",
+    "Sudden gap-up or gap-down openings driven by overnight global news"
   ]
 }
