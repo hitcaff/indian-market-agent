@@ -1,0 +1,55 @@
+{
+  "session": "pre_market",
+  "date": "2026-12-02",
+  "timestamp": "06:42 IST",
+  "market_bias": "bullish",
+  "bias_strength": "moderate",
+  "reasoning": {
+    "global_analysis": "Global cues are overwhelmingly positive, with SGX Nifty indicating a strong gap-up for Indian markets. Asian markets like Nikkei are soaring (+2.61%), and US tech futures (Nasdaq +1.55%) also show significant strength, suggesting a risk-on sentiment globally.",
+    "technical_analysis": "Both Nifty and Bank Nifty are poised for a substantial gap-up, opening well above their 9-day and 21-day EMAs, which is a bullish technical signal. Bank Nifty's RSI is already in bullish territory at 57.68, and Nifty's neutral RSI will likely turn bullish post-gap. However, the previous day's trend was neutral and the market was in a ranging regime.",
+    "options_analysis": "PCR for both Nifty and Bank Nifty stands at a neutral 1.0, and Max Pain/OI data is currently unavailable. This lack of comprehensive options data prevents a strong conviction based solely on derivatives, making it difficult to gauge immediate support/resistance from option chains post-gap.",
+    "sentiment_analysis": "Market news is largely positive, highlighting a rebound in AI stocks globally and several 'buy' recommendations for Indian stocks. FII/DII data is neutral for the previous day, offering no fresh directional input. The overall sentiment is buoyed by positive global market performance.",
+    "confluence_summary": "Despite strong bullish global cues indicating a significant gap-up, the inherent volatility and potential for profit booking after such a move warrant caution. The market was previously in a ranging regime, and while the gap could break it, waiting for price action confirmation after the open is prudent. Therefore, maintaining a 'NO TRADE' stance initially, as suggested by the system's confidence threshold, is advisable."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "N/A",
+    "key_levels_to_watch": [
+      "25817.88 (Support)",
+      "25984.22 (Potential Resistance/Support)",
+      "26197.02 (Resistance)"
+    ],
+    "invalidation": "N/A (No trade initiated)"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "N/A",
+    "key_levels_to_watch": [
+      "64000 (Psychological Support)",
+      "64200 (Initial Resistance)",
+      "64500 (Next Resistance)"
+    ],
+    "invalidation": "N/A (No trade initiated)"
+  },
+  "what_to_watch": [
+    "Initial price action post-gap-up: observe if the gap sustains or if profit booking occurs in the first 15-30 minutes.",
+    "Open Interest (OI) build-up at higher strike prices for Nifty and Bank Nifty to identify fresh resistance levels.",
+    "Any significant FII/DII activity during the trading session that could provide fresh directional cues.",
+    "Global market performance throughout the day, especially European and US markets, for sustained momentum."
+  ],
+  "risk_factors": [
+    "Potential for significant profit booking after a large gap-up, leading to a retracement or consolidation.",
+    "The market was in a ranging regime, and a large gap might lead to exhaustion rather than a sustained trend.",
+    "Lack of immediate follow-through buying after the initial surge could trap early long positions."
+  ]
+}
