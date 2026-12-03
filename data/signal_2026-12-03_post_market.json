@@ -1,15 +1,15 @@
 {
   "session": "post_market",
   "date": "2026-12-03",
-  "timestamp": "16:15 IST",
+  "timestamp": "19:29 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global markets present a mixed picture with mild pressure on US equity futures (Dow and Nasdaq down over 0.5%) and Asian peers showing divergence led by Nikkei's strength. Crude oil is softer, offering some relief, while safe-haven gold trades firmly higher amid global tech and crypto volatility.",
-    "technical_analysis": "Nifty closed essentially flat at 25,648.50 with RSI at 51.98, reflecting complete equilibrium between bulls and bears. Bank Nifty underperformed slightly, closing down 0.80% at 63,275.70, but remains bound within its consolidation range.",
-    "options_analysis": "Options data points to a neutral market stance with PCR sitting near 1.0. Lack of extreme positioning indicates range-bound expectations following the weekly expiry session.",
-    "sentiment_analysis": "Market sentiment is cautious ahead of the upcoming RBI monetary policy verdict and rate-sensitive sector adjustments. Global tech concerns and crypto sell-offs are countered by domestic institutional stability.",
-    "confluence_summary": "With both indices displaying neutral technical setups, flat momentum, and high volatility regimes surrounding upcoming macro events, capital preservation is paramount. Staying on the sidelines with a 'NO TRADE' posture is the most disciplined approach."
+    "global_analysis": "Global markets present a mixed picture with US futures sliding due to caution ahead of Nvidia CEO Huang's Senate hearing and regional Asian equities showing diverging trends. Crude oil has softened significantly by over 2%, offering macroeconomic relief, while safe-haven gold continues to rally.",
+    "technical_analysis": "Both Nifty 50 and Bank Nifty closed the session on a muted note, holding near crucial moving averages with RSI values hovering precisely in the neutral 50-54 zone. The absence of a strong directional trend and a high volatility regime (ATR at 1.24%) points to ongoing consolidation.",
+    "options_analysis": "PCR metrics stand balanced at 1.0, indicating a neutral sentiment among options market participants without any aggressive directional skew. With max pain and structural open interest markers currently unaligned for a breakout, range-bound behavior is heavily favored.",
+    "sentiment_analysis": "Domestic institutional flows remain flat, and market participant focus is squarely locked onto upcoming domestic triggers like the RBI policy outcome. Newsflow highlights defensive positioning, bond market optimism, and cautious corporate outlooks.",
+    "confluence_summary": "Given the conflicting global cues, neutral technical indicators, and elevated volatility surrounding weekly expiry dynamics, capital preservation is paramount. Therefore, staying on the sidelines with a 'NO TRADE' stance remains the most disciplined approach."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -20,10 +20,10 @@
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25479.5",
-      "25818.75"
+      "25479.5 (Support)",
+      "25818.75 (Resistance)"
     ],
-    "invalidation": "Clear break and sustain outside the 25470 - 25820 range"
+    "invalidation": "Breakout above 25818 or breakdown below 25479 with strong volume."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -34,18 +34,18 @@
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "62800",
-      "63800"
+      "62800 (Support)",
+      "63800 (Resistance)"
     ],
-    "invalidation": "Decisive directional close outside current consolidation band"
+    "invalidation": "Sustained move outside the day's consolidation range."
   },
   "what_to_watch": [
-    "RBI Monetary Policy announcement and rate decision",
-    "FII/DII cash and derivative flow trends",
-    "Global market reaction to US macroeconomic prints"
+    "Upcoming RBI policy announcement and commentary on liquidity/rates",
+    "US tech sector cues and Nvidia Senate hearing developments",
+    "FII/DII cash and derivative flow numbers in subsequent sessions"
   ],
   "risk_factors": [
-    "High volatility around rate-sensitive sectors",
-    "Global spillover from tech and crypto correction"
+    "High volatility regime driven by weekly expiry mechanics",
+    "Sudden overnight shifts in US futures and global risk sentiment"
   ]
 }
