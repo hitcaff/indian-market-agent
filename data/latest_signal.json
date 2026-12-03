@@ -1,15 +1,15 @@
 {
-  "session": "pre_market",
+  "session": "post_market",
   "date": "2026-12-03",
-  "timestamp": "03:20 IST",
-  "market_bias": "bearish",
-  "bias_strength": "moderate",
+  "timestamp": "16:15 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Gift Nifty indicates a sharp negative opening down 1.84% following mixed global cues, with tech-heavy Nasdaq futures down 0.69% while Dow futures managed mild gains. Commodity markets show strength in crude oil (+1.30%) and gold (+1.64%), reflecting defensive positioning amid global uncertainty.",
-    "technical_analysis": "Nifty trades near 25,670 with a bearish RSI of 41.76, while Bank Nifty stands at 63,785.55 showing a neutral RSI of 53.86. Both indices are currently in a ranging market regime with an ATR% of 1.17%, suggesting caution despite the gap-down opening indication.",
-    "options_analysis": "PCR for both Nifty and Bank Nifty rests at 1.0, indicating a neutral options stance with balanced open interest. Max Pain and specific strike concentrations require intraday price action confirmation as the weekly expiry unfolds.",
-    "sentiment_analysis": "FII and DII net flows are flat at zero, while news flow highlights defensive gold demand and cautious risk-taking in global markets for 2027. Stock-specific action remains mixed with brokerages recommending select buys like HDFC Bank and Bajaj Finance.",
-    "confluence_summary": "Despite the sharp negative gap indicated by Gift Nifty, the market regime is currently ranging with neutral options data and lack of directional FII confirmation. Given the high-risk environment of a weekly expiry, patience and capital preservation warrant staying on the sidelines until a clear trend emerges."
+    "global_analysis": "Global markets present a mixed picture with mild pressure on US equity futures (Dow and Nasdaq down over 0.5%) and Asian peers showing divergence led by Nikkei's strength. Crude oil is softer, offering some relief, while safe-haven gold trades firmly higher amid global tech and crypto volatility.",
+    "technical_analysis": "Nifty closed essentially flat at 25,648.50 with RSI at 51.98, reflecting complete equilibrium between bulls and bears. Bank Nifty underperformed slightly, closing down 0.80% at 63,275.70, but remains bound within its consolidation range.",
+    "options_analysis": "Options data points to a neutral market stance with PCR sitting near 1.0. Lack of extreme positioning indicates range-bound expectations following the weekly expiry session.",
+    "sentiment_analysis": "Market sentiment is cautious ahead of the upcoming RBI monetary policy verdict and rate-sensitive sector adjustments. Global tech concerns and crypto sell-offs are countered by domestic institutional stability.",
+    "confluence_summary": "With both indices displaying neutral technical setups, flat momentum, and high volatility regimes surrounding upcoming macro events, capital preservation is paramount. Staying on the sidelines with a 'NO TRADE' posture is the most disciplined approach."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -17,13 +17,13 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 40,
-    "risk_reward": "1:1",
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25470.92",
-      "25959.13"
+      "25479.5",
+      "25818.75"
     ],
-    "invalidation": "Sustained break outside the opening range with heavy volume."
+    "invalidation": "Clear break and sustain outside the 25470 - 25820 range"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -31,22 +31,21 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 40,
-    "risk_reward": "1:1",
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "63000",
-      "64500"
+      "62800",
+      "63800"
     ],
-    "invalidation": "Sharp breakdown or breakout from the morning consolidation zone."
+    "invalidation": "Decisive directional close outside current consolidation band"
   },
   "what_to_watch": [
-    "Opening price action relative to Gift Nifty gap-down indication",
-    "Options chain evolution and OI buildup during the first hour",
-    "Intraday support defense around 25,470 for Nifty"
+    "RBI Monetary Policy announcement and rate decision",
+    "FII/DII cash and derivative flow trends",
+    "Global market reaction to US macroeconomic prints"
   ],
   "risk_factors": [
-    "High volatility associated with Weekly Expiry day",
-    "False breakouts driven by sharp gap-down opening",
-    "Elevated global macro uncertainty"
+    "High volatility around rate-sensitive sectors",
+    "Global spillover from tech and crypto correction"
   ]
 }
