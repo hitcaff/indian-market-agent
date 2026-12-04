@@ -1,0 +1,51 @@
+{
+  "session": "post_market",
+  "date": "2026-12-04",
+  "timestamp": "22:59 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global markets present a mixed picture with sharp weakness in US tech stocks (Nasdaq futures down 2.16%) and Asian indices trading in the red. Meanwhile, crude oil has pulled back by 1.91%, offering some macro relief, and gold is finding safe-haven bids.",
+    "technical_analysis": "Nifty trades near 25,698 with an extreme oversold RSI of 9.12, signalling potential exhaustion in downside momentum despite a neutral trend. Bank Nifty holds a stronger posture with a 1.33% gain, though its RSI at 35.81 reflects a cautious near-term bias.",
+    "options_analysis": "Options data displays a balanced Put-Call Ratio (PCR) of 1.0, indicating lack of aggressive directional bets from institutional writers. Max pain and strike concentrations remain unconfirmed, suggesting a wait-and-watch approach.",
+    "sentiment_analysis": "FII and DII flow data indicates flat net activity for the session, while domestic headlines point to resilient corporate actions and brokerage upgrades on select large-caps like HDFC Bank and Bajaj Finance. However, broader crypto liquidations and risk-off global tech sentiment weigh on overall risk appetite.",
+    "confluence_summary": "High market volatility regime combined with conflicting global cues and moderate confidence metrics validate the decision to skip active positioning. Preserving capital under erratic conditions remains the optimal strategy."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25503.25",
+      "25848.45"
+    ],
+    "invalidation": "Breakout above 25848 or breakdown below 25503 with volume expansion"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63800",
+      "64500"
+    ],
+    "invalidation": "Sustained trade outside the 63800-64500 range"
+  },
+  "what_to_watch": [
+    "Nasdaq futures recovery or extended sell-off during US cash hours",
+    "FII cash and derivative flow numbers for tomorrow morning",
+    "Price action around Nifty support at 25,503"
+  ],
+  "risk_factors": [
+    "High volatility regime (ATR% at 1.24%) leading to whipsaws",
+    "Overnight spillover from sharp correction in US tech indices"
+  ]
+}
