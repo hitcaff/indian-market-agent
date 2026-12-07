@@ -1,0 +1,51 @@
+{
+  "session": "afternoon",
+  "date": "2026-12-07",
+  "timestamp": "14:14 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global markets present a mixed picture with slightly negative Nasdaq and Nikkei futures offset by positive Gift Nifty and Hang Seng cues. Crude oil has risen by over 1.8%, presenting a minor headwinds to domestic cost structures.",
+    "technical_analysis": "Nifty is trading flat at 25,751.35 with an RSI of 29.59 indicating oversold territory, but the trend remains neutral and choppy within a ranging regime. Bank Nifty is down 0.32% at 63,913.95 with a bearish RSI of 43.45, lacking strong directional momentum.",
+    "options_analysis": "Put-Call Ratio (PCR) for both indices stands flat at 1.0, signaling equilibrium between buyers and sellers with no distinct directional bias from options data.",
+    "sentiment_analysis": "FII and DII net flows are currently neutral at zero, and general domestic news points to stock-specific rather than macro-driven momentum. Risk sentiment remains normal with no major economic data expected today.",
+    "confluence_summary": "With indices pinned to their EMAs, neutral PCRs, and an overall ranging market regime lacking a strong catalyst, there is insufficient confluence for directional trades. Consequently, staying on the sidelines to avoid late-session chop is the prudent approach."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25686.75",
+      "25806.2"
+    ],
+    "invalidation": "Breakout beyond immediate resistance 25,806 or breakdown below support 25,686."
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63700",
+      "64150"
+    ],
+    "invalidation": "Decisive volume move outside the current consolidation range."
+  },
+  "what_to_watch": [
+    "Intraday price action around Nifty support at 25,686 and resistance at 25,806",
+    "Crude oil price movements and their impact on broader market sentiment",
+    "Late afternoon institutional activity and option chain shifts as expiry approaches"
+  ],
+  "risk_factors": [
+    "Whipsaw movements due to the ranging market regime and oversold Nifty RSI",
+    "Sudden volatility spikes from global market shifts during European trading hours"
+  ]
+}

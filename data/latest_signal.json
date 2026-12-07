@@ -1,15 +1,15 @@
 {
-  "session": "pre_market",
-  "date": "2026-12-05",
-  "timestamp": "01:28 IST",
+  "session": "afternoon",
+  "date": "2026-12-07",
+  "timestamp": "14:14 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Asian markets are trading deep in the red tracking a sharp tech-led sell-off on Wall Street, where Nasdaq futures plunged over 2% and Dow futures fell 0.59%. Crude oil is lower at $83.27, while safe-haven gold is bid higher near $3,806, reflecting heightened global risk aversion.",
-    "technical_analysis": "Nifty 50 sits at 25,698.90 with an extremely oversold RSI of 9.12, while Bank Nifty stands at 64,118.75 with a bearish RSI of 35.81. Both indices are displaying neutral underlying trends amid high volatility (ATR% at 1.24%), making immediate directional bets precarious.",
-    "options_analysis": "PCR for both Nifty and Bank Nifty remains neutral at 1.0, indicating a balanced positioning between puts and calls ahead of the major policy announcement. Max pain and option strike data show no clear directional dominance due to the event-driven paralysis.",
-    "sentiment_analysis": "FII and DII net flows are flat at \u20b90 Cr, showing institutional caution ahead of today's RBI policy meeting. Major global tech bloodbath headlines and domestic stock-specific broker calls dominate the news flow, but macro sentiment is entirely overshadowed by the domestic central bank event.",
-    "confluence_summary": "With a high-risk RBI policy day in play and global markets flashing severe risk-off signals alongside choppy technical indicators, confidence remains well below our minimum threshold. Capital preservation is paramount, making 'NO TRADE' the only prudent stance for the opening session."
+    "global_analysis": "Global markets present a mixed picture with slightly negative Nasdaq and Nikkei futures offset by positive Gift Nifty and Hang Seng cues. Crude oil has risen by over 1.8%, presenting a minor headwinds to domestic cost structures.",
+    "technical_analysis": "Nifty is trading flat at 25,751.35 with an RSI of 29.59 indicating oversold territory, but the trend remains neutral and choppy within a ranging regime. Bank Nifty is down 0.32% at 63,913.95 with a bearish RSI of 43.45, lacking strong directional momentum.",
+    "options_analysis": "Put-Call Ratio (PCR) for both indices stands flat at 1.0, signaling equilibrium between buyers and sellers with no distinct directional bias from options data.",
+    "sentiment_analysis": "FII and DII net flows are currently neutral at zero, and general domestic news points to stock-specific rather than macro-driven momentum. Risk sentiment remains normal with no major economic data expected today.",
+    "confluence_summary": "With indices pinned to their EMAs, neutral PCRs, and an overall ranging market regime lacking a strong catalyst, there is insufficient confluence for directional trades. Consequently, staying on the sidelines to avoid late-session chop is the prudent approach."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -17,13 +17,13 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 40,
+    "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25469.55",
-      "25815.05"
+      "25686.75",
+      "25806.2"
     ],
-    "invalidation": "RBI policy outcome surprises drastically and breaks daily range bounds with heavy volume."
+    "invalidation": "Breakout beyond immediate resistance 25,806 or breakdown below support 25,686."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -31,21 +31,21 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 40,
+    "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "64000",
-      "64500"
+      "63700",
+      "64150"
     ],
-    "invalidation": "RBI rate decision triggers sharp breakout past major intraday resistance zones."
+    "invalidation": "Decisive volume move outside the current consolidation range."
   },
   "what_to_watch": [
-    "RBI Monetary Policy Committee announcement and Governor's press conference",
-    "Intraday reaction around Nifty support at 25,469 and resistance at 25,815",
-    "Global tech sector sentiment bleed into domestic IT heavyweights"
+    "Intraday price action around Nifty support at 25,686 and resistance at 25,806",
+    "Crude oil price movements and their impact on broader market sentiment",
+    "Late afternoon institutional activity and option chain shifts as expiry approaches"
   ],
   "risk_factors": [
-    "High volatility regime (ATR 1.24%) with potential whipsaw movements around the RBI event",
-    "Negative Asian market cues and sharp Nasdaq weakness spilling over at open"
+    "Whipsaw movements due to the ranging market regime and oversold Nifty RSI",
+    "Sudden volatility spikes from global market shifts during European trading hours"
   ]
 }
