@@ -1,51 +1,51 @@
 {
-  "session": "post_market",
-  "date": "2026-12-07",
-  "timestamp": "23:57 IST",
+  "session": "pre_market",
+  "date": "2026-12-08",
+  "timestamp": "03:41 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global cues are broadly negative with sharp corrections in US index futures (Nasdaq down 1.78%, Dow down 0.60%) led by tech and AI scrutiny, alongside a deep sell-off in Asian markets like Nikkei (-3.22%). However, Gift Nifty currently indicates a slight positive opening at 25,921.20 (+0.87%), showing some decoupling tendency.",
-    "technical_analysis": "Both Nifty (25,921.20) and Bank Nifty (64,265.60) are currently range-bound with neutral RSI levels around 52. ATR% at 1.09% points toward moderate volatility within a defined channel, lacking clear directional momentum.",
-    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting a balanced tug-of-war between option buyers and sellers. In the absence of extreme max pain or heavy directional OI concentrations, the options data supports a consolidation phase.",
-    "sentiment_analysis": "FII/DII data is currently flat/neutral, while global tech headwinds (Tesla, Nvidia, AI scrutiny) dominate media headlines. Domestically, IPO activity and RBI cash infusion bets provide a mixed backdrop without immediate directional triggers for index derivatives.",
-    "confluence_summary": "With global markets turning defensive due to tech sell-offs while domestic technicals remain range-bound and neutral, risk-reward favors staying on the sidelines. Insufficient directional confluence justifies maintaining a 'NO TRADE' stance for the upcoming session."
+    "global_analysis": "Global markets present a mixed picture with Asian indices trading sharply lower (Nikkei down over 3%, Hang Seng and US futures sliding due to heavy tech and AI sell-offs, including Tesla and Nvidia). However, Gift Nifty is indicating a positive opening around 25,921 (+1.06%), creating a decoupling effect that warrants caution.",
+    "technical_analysis": "Both Nifty 50 and Bank Nifty are in a ranging regime with RSI hovering near neutral levels around 52. ATR% at 1.09% indicates moderate volatility, but lacking a clear trend direction as prices sit right on short-term EMA levels.",
+    "options_analysis": "PCR is currently sitting at 1.0, signifying a balanced market sentiment with no aggressive call writing or put accumulation dominating the structure yet. Max pain and strike-specific OI data are flat, reflecting indecision among options participants ahead of the opening bell.",
+    "sentiment_analysis": "FII and DII flow data shows neutral net activity at zero, while corporate news highlights upcoming IPO action and analyst target upgrades for select banking and financial counters like HDFC Bank and Bajaj Finance.",
+    "confluence_summary": "Despite Gift Nifty pointing to a positive gap-up opening, weak Asian cues, tech-led global pressures, and neutral technical indicators create a conflicting setup. Therefore, staying on the sidelines with a 'NO TRADE' stance until price action establishes a clear directional bias post-open is the prudent approach."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25758.4 (Support)",
-      "26002.6 (Resistance)"
+      "25854.4",
+      "26009.9"
     ],
-    "invalidation": "Clear breakout above 26,084 or breakdown below 25,595 on high volume"
+    "invalidation": "Persistent trading outside the opening range with volume expansion."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "64,000 (Psychological Support)",
-      "64,500 (Resistance)"
+      "64000",
+      "64500"
     ],
-    "invalidation": "Sustained momentum beyond the current day's consolidation range"
+    "invalidation": "Sharp breakdown or breakout of the initial balance range."
   },
   "what_to_watch": [
-    "Gift Nifty movement vs actual opening gap sustainability",
-    "FII/DII cash and derivative net flows at market open",
-    "Follow-through selling or recovery in US tech futures overnight"
+    "Opening price action relative to Gift Nifty gap indications",
+    "FII and DII cash and derivative activity after market open",
+    "Banking sector movement led by HDFC Bank and major financials"
   ],
   "risk_factors": [
-    "Potential sharp gap-down opening if Asian and US negative sentiment spills over completely",
-    "Choppy, range-bound price action causing theta decay in option selling strategies"
+    "Sharp divergence between positive Gift Nifty and negative Asian/US tech cues",
+    "Choppy, range-bound price action causing whipsaws on early breakout attempts"
   ]
 }
