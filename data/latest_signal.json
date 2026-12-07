@@ -1,51 +1,51 @@
 {
-  "session": "afternoon",
+  "session": "post_market",
   "date": "2026-12-07",
-  "timestamp": "14:14 IST",
+  "timestamp": "23:57 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global markets present a mixed picture with slightly negative Nasdaq and Nikkei futures offset by positive Gift Nifty and Hang Seng cues. Crude oil has risen by over 1.8%, presenting a minor headwinds to domestic cost structures.",
-    "technical_analysis": "Nifty is trading flat at 25,751.35 with an RSI of 29.59 indicating oversold territory, but the trend remains neutral and choppy within a ranging regime. Bank Nifty is down 0.32% at 63,913.95 with a bearish RSI of 43.45, lacking strong directional momentum.",
-    "options_analysis": "Put-Call Ratio (PCR) for both indices stands flat at 1.0, signaling equilibrium between buyers and sellers with no distinct directional bias from options data.",
-    "sentiment_analysis": "FII and DII net flows are currently neutral at zero, and general domestic news points to stock-specific rather than macro-driven momentum. Risk sentiment remains normal with no major economic data expected today.",
-    "confluence_summary": "With indices pinned to their EMAs, neutral PCRs, and an overall ranging market regime lacking a strong catalyst, there is insufficient confluence for directional trades. Consequently, staying on the sidelines to avoid late-session chop is the prudent approach."
+    "global_analysis": "Global cues are broadly negative with sharp corrections in US index futures (Nasdaq down 1.78%, Dow down 0.60%) led by tech and AI scrutiny, alongside a deep sell-off in Asian markets like Nikkei (-3.22%). However, Gift Nifty currently indicates a slight positive opening at 25,921.20 (+0.87%), showing some decoupling tendency.",
+    "technical_analysis": "Both Nifty (25,921.20) and Bank Nifty (64,265.60) are currently range-bound with neutral RSI levels around 52. ATR% at 1.09% points toward moderate volatility within a defined channel, lacking clear directional momentum.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting a balanced tug-of-war between option buyers and sellers. In the absence of extreme max pain or heavy directional OI concentrations, the options data supports a consolidation phase.",
+    "sentiment_analysis": "FII/DII data is currently flat/neutral, while global tech headwinds (Tesla, Nvidia, AI scrutiny) dominate media headlines. Domestically, IPO activity and RBI cash infusion bets provide a mixed backdrop without immediate directional triggers for index derivatives.",
+    "confluence_summary": "With global markets turning defensive due to tech sell-offs while domestic technicals remain range-bound and neutral, risk-reward favors staying on the sidelines. Insufficient directional confluence justifies maintaining a 'NO TRADE' stance for the upcoming session."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25686.75",
-      "25806.2"
+      "25758.4 (Support)",
+      "26002.6 (Resistance)"
     ],
-    "invalidation": "Breakout beyond immediate resistance 25,806 or breakdown below support 25,686."
+    "invalidation": "Clear breakout above 26,084 or breakdown below 25,595 on high volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "63700",
-      "64150"
+      "64,000 (Psychological Support)",
+      "64,500 (Resistance)"
     ],
-    "invalidation": "Decisive volume move outside the current consolidation range."
+    "invalidation": "Sustained momentum beyond the current day's consolidation range"
   },
   "what_to_watch": [
-    "Intraday price action around Nifty support at 25,686 and resistance at 25,806",
-    "Crude oil price movements and their impact on broader market sentiment",
-    "Late afternoon institutional activity and option chain shifts as expiry approaches"
+    "Gift Nifty movement vs actual opening gap sustainability",
+    "FII/DII cash and derivative net flows at market open",
+    "Follow-through selling or recovery in US tech futures overnight"
   ],
   "risk_factors": [
-    "Whipsaw movements due to the ranging market regime and oversold Nifty RSI",
-    "Sudden volatility spikes from global market shifts during European trading hours"
+    "Potential sharp gap-down opening if Asian and US negative sentiment spills over completely",
+    "Choppy, range-bound price action causing theta decay in option selling strategies"
   ]
 }
