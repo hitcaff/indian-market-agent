@@ -1,15 +1,15 @@
 {
   "session": "pre_market",
   "date": "2026-12-08",
-  "timestamp": "03:41 IST",
+  "timestamp": "06:23 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global markets present a mixed picture with Asian indices trading sharply lower (Nikkei down over 3%, Hang Seng and US futures sliding due to heavy tech and AI sell-offs, including Tesla and Nvidia). However, Gift Nifty is indicating a positive opening around 25,921 (+1.06%), creating a decoupling effect that warrants caution.",
-    "technical_analysis": "Both Nifty 50 and Bank Nifty are in a ranging regime with RSI hovering near neutral levels around 52. ATR% at 1.09% indicates moderate volatility, but lacking a clear trend direction as prices sit right on short-term EMA levels.",
-    "options_analysis": "PCR is currently sitting at 1.0, signifying a balanced market sentiment with no aggressive call writing or put accumulation dominating the structure yet. Max pain and strike-specific OI data are flat, reflecting indecision among options participants ahead of the opening bell.",
-    "sentiment_analysis": "FII and DII flow data shows neutral net activity at zero, while corporate news highlights upcoming IPO action and analyst target upgrades for select banking and financial counters like HDFC Bank and Bajaj Finance.",
-    "confluence_summary": "Despite Gift Nifty pointing to a positive gap-up opening, weak Asian cues, tech-led global pressures, and neutral technical indicators create a conflicting setup. Therefore, staying on the sidelines with a 'NO TRADE' stance until price action establishes a clear directional bias post-open is the prudent approach."
+    "global_analysis": "Global markets present a mixed and largely negative picture as US indices slide due to scrutiny on the AI trade and a major plunge in Tesla following a deal collapse. Asian markets like Nikkei (-1.42%) and Hang Seng (-0.82%) are reacting downwards to these global tech-led sell-offs, offsetting the positive momentum seen in Gift Nifty (+1.06%).",
+    "technical_analysis": "Both Nifty 50 and Bank Nifty are currently in a neutral ranging regime with RSI hovering near the neutral 52 mark. Price action is consolidating right around key moving averages, lacking a definitive trend breakout despite minor opening strength indicated by Gift Nifty.",
+    "options_analysis": "PCR stands at a balanced 1.0, indicating a neutral sentiment with no clear directional bias from option writers. Max pain and strike data show evenly distributed open interest, pointing towards a range-bound opening session.",
+    "sentiment_analysis": "FII and DII net flows are neutral/flat, and domestic news highlights typical IPO activity alongside cautious broker calls. Overall market sentiment remains watchful as traders digest the overnight tech rout in US markets.",
+    "confluence_summary": "Despite a positive Gift Nifty indication, heavy global tech headwinds, neutral technical indicators, and a ranging market regime advise caution. Therefore, maintaining a 'NO TRADE' stance until clear intraday price action breaks the key consolidation levels is the most prudent approach."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -20,10 +20,10 @@
     "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25854.4",
-      "26009.9"
+      "25610",
+      "26010"
     ],
-    "invalidation": "Persistent trading outside the opening range with volume expansion."
+    "invalidation": "Clear breakout above resistance or breakdown below support with high volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -34,18 +34,18 @@
     "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "64000",
-      "64500"
+      "63800",
+      "64600"
     ],
-    "invalidation": "Sharp breakdown or breakout of the initial balance range."
+    "invalidation": "Sustained momentum outside the morning range bounds"
   },
   "what_to_watch": [
-    "Opening price action relative to Gift Nifty gap indications",
-    "FII and DII cash and derivative activity after market open",
-    "Banking sector movement led by HDFC Bank and major financials"
+    "Opening reaction to global tech sell-off",
+    "FII/DII cash and derivative activity during the first hour",
+    "Bank Nifty behavior around the 64,265 pivot"
   ],
   "risk_factors": [
-    "Sharp divergence between positive Gift Nifty and negative Asian/US tech cues",
-    "Choppy, range-bound price action causing whipsaws on early breakout attempts"
+    "Sudden volatility spillover from weak US futures and Asian peers",
+    "Whipsaw movements typical of a ranging market regime"
   ]
 }
