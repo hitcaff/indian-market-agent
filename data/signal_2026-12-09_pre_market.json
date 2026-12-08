@@ -1,0 +1,51 @@
+{
+  "session": "pre_market",
+  "date": "2026-12-09",
+  "timestamp": "04:12 IST",
+  "market_bias": "bullish",
+  "bias_strength": "moderate",
+  "reasoning": {
+    "global_analysis": "Global markets are displaying strong positive momentum, led by firm gains across US futures (Dow +0.43%, Nasdaq +0.73%) and Asian peers including Hang Seng (+1.26%) and Gift Nifty (+0.92%). Crude oil is moving up slightly (+0.85%) while gold remains range-bound, suggesting a supportive risk-on environment for Indian equities at the open.",
+    "technical_analysis": "Nifty is positioned near 25,935 with an extreme RSI reading of 93.03, pointing to an overbought condition despite a trending market regime and ATR% of 1.14%. Bank Nifty trades around 64,155 with a bullish RSI of 61.5, showing healthier momentum compared to Nifty's stretched indicators.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, indicating balanced open interest distribution without extreme skewness towards calls or puts. Max pain and option strike data are flat/uninitialized, requiring cautious intraday tracking post-open for accurate support and resistance buildup.",
+    "sentiment_analysis": "Institutional flows are neutral with FII and DII net at zero due to the early pre-market window. Brokerage action highlights specific stock recommendations such as HDFC Bank, Bajaj Finance, and Tejas Networks, providing stock-specific action while broader macro sentiment tracks global risk-on cues.",
+    "confluence_summary": "Despite strong global cues and positive index levels, Nifty's extremely overbought RSI (93.03) warrants caution against chasing early gap-ups. Consequently, both Nifty and Bank Nifty trade setups remain filtered out below the 65% confidence threshold, favoring a wait-and-watch approach for better risk-reward setups post-open."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "25816 - 25935",
+    "stop_loss": 25710,
+    "target_1": 26084,
+    "target_2": 26247,
+    "confidence_pct": 60,
+    "risk_reward": "1:1.5",
+    "key_levels_to_watch": [
+      "25816 (Support)",
+      "26084 (Resistance)"
+    ],
+    "invalidation": "Sustained trading below 25,710 invalidates bullish continuation bias."
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "63900 - 64155",
+    "stop_loss": 63750,
+    "target_1": 64500,
+    "target_2": 64800,
+    "confidence_pct": 60,
+    "risk_reward": "1:1.5",
+    "key_levels_to_watch": [
+      "64000 (Psychological Support)",
+      "64500 (Resistance)"
+    ],
+    "invalidation": "Breakdown below 63,750 invalidates short-term bullish structure."
+  },
+  "what_to_watch": [
+    "Nifty opening price action relative to the 25,935 level and how it handles the overbought RSI.",
+    "FII/DII cash and derivatives net activity updates after market hours.",
+    "Intraday options chain shifts for fresh PCR and Max Pain migrations."
+  ],
+  "risk_factors": [
+    "Extreme RSI levels on Nifty (93.03) increasing the probability of a sharp mean-reversion pull-back.",
+    "Potential profit-booking at higher levels tracking global opening gaps."
+  ]
+}
