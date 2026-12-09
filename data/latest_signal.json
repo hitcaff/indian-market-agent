@@ -1,51 +1,52 @@
 {
-  "session": "post_market",
-  "date": "2026-12-09",
-  "timestamp": "17:19 IST",
+  "session": "pre_market",
+  "date": "2026-12-10",
+  "timestamp": "01:27 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global indices present a mixed-to-negative picture with US futures (Dow and Nasdaq) trading lower alongside a weak Asian session led by Nikkei and Hang Seng. Gift Nifty remains essentially flat, indicating muted opening cues for the domestic market despite minor positive divergence.",
-    "technical_analysis": "Both Nifty 50 and Bank Nifty exhibit overbought RSI readings (99.01 and 91.13 respectively) while moving averages align flat within a ranging market regime. The lack of directional trend and narrow ATR% expansion imply consolidation phases are underway at current elevated levels.",
-    "options_analysis": "Options metrics show a neutral Put-Call Ratio (PCR) of 1.0, with baseline readings across max pain and derivative data structures. This points toward balanced writing on both sides and an absence of strong directional positioning from institutional market participants.",
-    "sentiment_analysis": "Institutional flows remain neutral with zero net activity recorded for FIIs and DIIs on the session. Market news highlights selective stock-specific action in names like Adani, RIL, and HDFC Bank, but lacks broader macro catalysts to shift overall risk appetite.",
-    "confluence_summary": "With heavily overbought momentum oscillators offset by neutral options data and lacklustre institutional flows, high-probability setups are absent. Standing aside with a 'NO TRADE' posture is the most disciplined approach to preserve capital until a clear breakout or mean-reversion materializes."
+    "global_analysis": "Global cues are mixed to slightly negative with US markets under pressure following a widely expected 25 bps Fed rate hike. Asian indices like Nikkei are down, while Gift Nifty points to a flat-to-positive opening around 25,963.",
+    "technical_analysis": "Both Nifty 50 (25,963.35) and Bank Nifty (64,295.95) are showing extremely overbought RSI levels (99.01 and 91.13 respectively) amid a ranging market regime. ATR% at 1.08% and flat EMA alignments indicate a lack of clear directional momentum.",
+    "options_analysis": "Options metrics show a neutral PCR of 1.0 with flat max pain and zeroed regional strike data, pointing toward range-bound consolidation.",
+    "sentiment_analysis": "FII and DII net flows are flat at \u20b90 Cr, and institutional block deals like Paytm stake trimming offer neutral micro-sentiment. Global risk-off sentiment from the US rate hike balances domestic brokerage buying recommendations.",
+    "confluence_summary": "Given the extreme overbought RSI readings, ranging market structure, and elevated risk due to weekly expiry, chasing directional trades is statistically unfavorable. Staying on the sidelines with a NO TRADE stance protects capital until clearer setups emerge."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 30,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25855",
-      "26056"
+      "25836",
+      "26038"
     ],
-    "invalidation": "Clear breakout above resistance or breakdown below support with high volume"
+    "invalidation": "Clean breakout above 26,038 or breakdown below 25,737 with high volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 30,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
       "64000",
       "64500"
     ],
-    "invalidation": "Decisive directional breakout from current consolidation zone"
+    "invalidation": "Decisive momentum break out of the 64,000 - 64,500 consolidation zone"
   },
   "what_to_watch": [
-    "Overbought RSI cooldown across Nifty and Bank Nifty",
-    "FII/DII cash and derivative flow changes in subsequent sessions",
-    "Global market direction, particularly US index futures movement"
+    "Weekly expiry volatility and potential option decay traps",
+    "Reaction of domestic indices to negative US futures and Fed rate hike fallout",
+    "Price action around Nifty resistance at 26,038 and support at 25,836"
   ],
   "risk_factors": [
-    "Extreme RSI levels increasing probability of sudden mean-reversion dips",
-    "Weak Asian and US futures sentiment spilling over into domestic trade"
+    "Extreme overbought RSI (99.01 on Nifty, 91.13 on Bank Nifty) raising correction risks",
+    "High intraday volatility typical of weekly expiry sessions",
+    "Global spillover from soft US equity futures and sliding crude oil"
   ]
 }
