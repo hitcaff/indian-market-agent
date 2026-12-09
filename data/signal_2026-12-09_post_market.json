@@ -1,0 +1,51 @@
+{
+  "session": "post_market",
+  "date": "2026-12-09",
+  "timestamp": "17:19 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global indices present a mixed-to-negative picture with US futures (Dow and Nasdaq) trading lower alongside a weak Asian session led by Nikkei and Hang Seng. Gift Nifty remains essentially flat, indicating muted opening cues for the domestic market despite minor positive divergence.",
+    "technical_analysis": "Both Nifty 50 and Bank Nifty exhibit overbought RSI readings (99.01 and 91.13 respectively) while moving averages align flat within a ranging market regime. The lack of directional trend and narrow ATR% expansion imply consolidation phases are underway at current elevated levels.",
+    "options_analysis": "Options metrics show a neutral Put-Call Ratio (PCR) of 1.0, with baseline readings across max pain and derivative data structures. This points toward balanced writing on both sides and an absence of strong directional positioning from institutional market participants.",
+    "sentiment_analysis": "Institutional flows remain neutral with zero net activity recorded for FIIs and DIIs on the session. Market news highlights selective stock-specific action in names like Adani, RIL, and HDFC Bank, but lacks broader macro catalysts to shift overall risk appetite.",
+    "confluence_summary": "With heavily overbought momentum oscillators offset by neutral options data and lacklustre institutional flows, high-probability setups are absent. Standing aside with a 'NO TRADE' posture is the most disciplined approach to preserve capital until a clear breakout or mean-reversion materializes."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25855",
+      "26056"
+    ],
+    "invalidation": "Clear breakout above resistance or breakdown below support with high volume"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "64000",
+      "64500"
+    ],
+    "invalidation": "Decisive directional breakout from current consolidation zone"
+  },
+  "what_to_watch": [
+    "Overbought RSI cooldown across Nifty and Bank Nifty",
+    "FII/DII cash and derivative flow changes in subsequent sessions",
+    "Global market direction, particularly US index futures movement"
+  ],
+  "risk_factors": [
+    "Extreme RSI levels increasing probability of sudden mean-reversion dips",
+    "Weak Asian and US futures sentiment spilling over into domestic trade"
+  ]
+}
