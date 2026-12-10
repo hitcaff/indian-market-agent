@@ -1,0 +1,51 @@
+{
+  "session": "post_market",
+  "date": "2026-12-10",
+  "timestamp": "20:11 IST",
+  "market_bias": "bearish",
+  "bias_strength": "moderate",
+  "reasoning": {
+    "global_analysis": "Global markets are facing strong headwinds with US futures sliding following Nvidia warnings and hawkish Fed sentiment, dragging Gift Nifty down by nearly 0.94%. European and Asian indices are mostly mixed, while crude oil trades higher at $82.88, adding inflationary pressures.",
+    "technical_analysis": "Nifty closed down 0.94% at 25,719.45, showing neutral-to-weak momentum with an RSI of 52.02 and approaching immediate support at 25,613. Bank Nifty is showing clearer weakness with an RSI of 34.87, closing down 0.66% at 63,869.55.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, indicating balanced writing as participants square off positions following the weekly expiry. Lack of definitive max-pain or extreme OI skew points to a consolidation or continued profit-booking phase ahead.",
+    "sentiment_analysis": "FII/DII data shows a neutral stance, but news flow is dominated by heavy profit-booking, including a 3% plunge in Reliance Industries and reports of Blackstone stake sales in Mphasis. Overall market sentiment is cautious as experts warn of extended corrections.",
+    "confluence_summary": "Despite the trending regime flag, the combination of weak global cues, local profit-booking in heavyweight stocks like RIL, and lack of clear directional option metrics supports maintaining a NO TRADE stance for tomorrow's opening sessions."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "25600 - 25900",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 45,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25613",
+      "25917"
+    ],
+    "invalidation": "Strong break below 25,500 support or gap-up recovery past 25,920"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "63500 - 64200",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 45,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63500",
+      "64200"
+    ],
+    "invalidation": "Decisive breakdown below 63,500 or reversal above 64,200"
+  },
+  "what_to_watch": [
+    "Gift Nifty movement during Asian trading hours",
+    "Opening reaction around Nifty support at 25,613",
+    "Recovery or continued weakness in heavyweights like Reliance Industries and HDFC Bank"
+  ],
+  "risk_factors": [
+    "Overnight gap-down opening driven by US futures and Nvidia/Fed concerns",
+    "High volatility due to ongoing profit-booking across sectors"
+  ]
+}
