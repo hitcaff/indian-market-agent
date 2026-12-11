@@ -1,15 +1,15 @@
 {
-  "session": "pre_market",
+  "session": "mid_morning",
   "date": "2026-12-11",
-  "timestamp": "07:35 IST",
-  "market_bias": "bearish",
-  "bias_strength": "strong",
+  "timestamp": "10:24 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global equities are experiencing a severe sell-off, led by heavy tech liquidations and AI jitters on Wall Street where Dow Futures dropped 3.36% and Nasdaq plunged 4.16%. Asian markets followed suit with Nikkei (-2.62%) and Hang Seng (-2.26%) deep in the red, while Gift Nifty indicates a sharp gap-down opening near 25,719.",
-    "technical_analysis": "Nifty trades near 25,719 with neutral RSI at 52.02, but faces immediate downside pressure following the sharp global rout. Bank Nifty shows a weaker technical stance with a bearish RSI of 34.87, signalling underperformance and vulnerability to further selling near 63,869.",
-    "options_analysis": "PCR stands at a neutral 1.0 for both indices, though options metrics indicate lack of clear directional positioning prior to the gap down. Max pain and strike concentrations will need re-evaluation post the opening bell as heavy selling alters open interest distribution.",
-    "sentiment_analysis": "Market sentiment is severely dented by 'King dollar' strengthening and AI trade fatigue, causing risk-off behavior across global portfolios. FII/DII net flows are flat, but domestic sentiment will likely turn defensive tracking overnight US carnage.",
-    "confluence_summary": "Despite strong bearish global cues and gap-down indications, the calculated risk-reward ratios for intraday setups remain unfavorable for immediate aggressive shorting at the open. Maintaining a disciplined 'NO TRADE' stance until price action stabilizes near key supports is the optimal strategy."
+    "global_analysis": "Asian markets are trading under intense pressure, led by a sharp 3.08% drop in the Nikkei and negative cues from US futures following heavy selling in Nasdaq AI-related stocks. Crude oil and gold are also trading lower, reflecting global risk-off sentiment and commodity softening.",
+    "technical_analysis": "Both Nifty 50 (25,681.60) and Bank Nifty (63,573.60) show RSI indicators plunging into deep oversold territory near 13-14, signaling extreme intraday momentum exhaustion. However, trend structures remain technically neutral with price action hovering tightly around EMA9/EMA21 convergence zones, lacking a clear directional break.",
+    "options_analysis": "PCR stands at a neutral 1.0, and specific max pain or strike-level open interest metrics are currently flat or unconfigured. This absence of strong directional skew in the options chain supports a wait-and-watch approach.",
+    "sentiment_analysis": "FII and DII flow data is neutral at zero net volumes, while domestic news highlights selective stock action and corporate updates like the OYO IPO and SAIL OFS. Global tech sector weakness creates a cautious undertone for local market participants.",
+    "confluence_summary": "Despite extreme oversold RSI readings, the heavy global sell-off clashes with a lack of clear technical confirmation or directional support from options data. Therefore, staying on the sidelines with a NO TRADE stance is the most prudent strategy until a defined breakout or reversal pattern emerges."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -18,13 +18,12 @@
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 35,
-    "risk_reward": "1:0.98",
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25588",
-      "25775",
-      "26079"
+      "25569.57",
+      "25773.97"
     ],
-    "invalidation": "Sharp recovery above 26,000 backed by strong institutional buying"
+    "invalidation": "Clean break and hold outside the 25,569 - 25,774 range"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -32,23 +31,21 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 30,
-    "risk_reward": "1:0.38",
+    "confidence_pct": 35,
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "63500",
-      "63869",
-      "64500"
+      "63000",
+      "64000"
     ],
-    "invalidation": "Bank Nifty holding above 64,000 psychological mark with banking sector outperformance"
+    "invalidation": "Decisive volume breakout above 64,000 or breakdown below 63,000"
   },
   "what_to_watch": [
-    "Initial price action and sustainment below the gap-down opening levels",
-    "FII and DII cash and derivatives data during early trade",
-    "Global bond yields and US Dollar Index movement impacting emerging markets"
+    "Reaction of European markets upon opening",
+    "Intraday recovery or breakdown from the oversold RSI levels",
+    "Volume expansion near Nifty support at 25,569"
   ],
   "risk_factors": [
-    "High intraday volatility driven by panicked global tech liquidations",
-    "Unfavorable risk-reward ratios for fresh short entries at the open",
-    "Potential whipsaws near immediate technical support zones"
+    "Whipsaw risk due to severe oversold conditions conflicting with weak global cues",
+    "Spillover selling from US tech and Asian markets into Indian heavyweights"
   ]
 }

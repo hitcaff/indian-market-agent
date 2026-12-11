@@ -1,0 +1,51 @@
+{
+  "session": "mid_morning",
+  "date": "2026-12-11",
+  "timestamp": "10:24 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Asian markets are trading under intense pressure, led by a sharp 3.08% drop in the Nikkei and negative cues from US futures following heavy selling in Nasdaq AI-related stocks. Crude oil and gold are also trading lower, reflecting global risk-off sentiment and commodity softening.",
+    "technical_analysis": "Both Nifty 50 (25,681.60) and Bank Nifty (63,573.60) show RSI indicators plunging into deep oversold territory near 13-14, signaling extreme intraday momentum exhaustion. However, trend structures remain technically neutral with price action hovering tightly around EMA9/EMA21 convergence zones, lacking a clear directional break.",
+    "options_analysis": "PCR stands at a neutral 1.0, and specific max pain or strike-level open interest metrics are currently flat or unconfigured. This absence of strong directional skew in the options chain supports a wait-and-watch approach.",
+    "sentiment_analysis": "FII and DII flow data is neutral at zero net volumes, while domestic news highlights selective stock action and corporate updates like the OYO IPO and SAIL OFS. Global tech sector weakness creates a cautious undertone for local market participants.",
+    "confluence_summary": "Despite extreme oversold RSI readings, the heavy global sell-off clashes with a lack of clear technical confirmation or directional support from options data. Therefore, staying on the sidelines with a NO TRADE stance is the most prudent strategy until a defined breakout or reversal pattern emerges."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 35,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25569.57",
+      "25773.97"
+    ],
+    "invalidation": "Clean break and hold outside the 25,569 - 25,774 range"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 35,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63000",
+      "64000"
+    ],
+    "invalidation": "Decisive volume breakout above 64,000 or breakdown below 63,000"
+  },
+  "what_to_watch": [
+    "Reaction of European markets upon opening",
+    "Intraday recovery or breakdown from the oversold RSI levels",
+    "Volume expansion near Nifty support at 25,569"
+  ],
+  "risk_factors": [
+    "Whipsaw risk due to severe oversold conditions conflicting with weak global cues",
+    "Spillover selling from US tech and Asian markets into Indian heavyweights"
+  ]
+}
