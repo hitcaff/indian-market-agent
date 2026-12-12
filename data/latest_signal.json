@@ -1,15 +1,15 @@
 {
-  "session": "pre_market",
+  "session": "mid_morning",
   "date": "2026-12-12",
-  "timestamp": "07:27 IST",
+  "timestamp": "10:10 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global cues present a mixed picture with US markets ending higher (Nasdaq futures up 1.28%) supported by declining oil prices (-6.06%), contrasted by sharp weakness in Asian markets led by Nikkei (-3.02%) and mild pressure on Gift Nifty. Overall, cross-currents from tech strength and regional sell-offs keep the directional bias restrained during the pre-open.",
-    "technical_analysis": "Nifty trades near the 25,921 level with a neutral RSI of 50.06 and overlapping EMAs, indicating a lack of clear momentum. Bank Nifty shows a slightly firmer stance with an RSI of 60.56, but broader trend indicators for both indices suggest consolidation within defined support and resistance boundaries.",
-    "options_analysis": "Options metrics show a neutral Put-Call Ratio (PCR) of 1.0 for both indices, reflecting balanced participation between option writers on both sides. Immediate open interest clusters lack distinct heavy accumulation to dictate a runaway directional breakout at the open.",
-    "sentiment_analysis": "Institutional flows remain neutral with flat FII/DII data, while corporate news highlights target adjustments on key heavyweights like HDFC Bank and Bajaj Finance. General market sentiment is balanced, awaiting definitive intraday price action catalysts.",
-    "confluence_summary": "Due to conflicting global signals, neutral technical momentum, and balanced options data, there is insufficient confluence to warrant an aggressive directional position at the start of the session. A 'NO TRADE' stance is maintained until clearer price discovery unfolds post-market open."
+    "global_analysis": "Global cues are deeply mixed, featuring strong tech-led Nasdaq futures gains (+1.18%) offset by a sharp plunge in Japan's Nikkei (-3.76%) and weaker European and Asian sentiment. Crude oil has dropped significantly (-6.06%), which provides macro relief for India's import balance, but overall cross-market volatility dictates caution.",
+    "technical_analysis": "Nifty 50 trades flat at 25,921.80 right on its short-term EMAs with a neutral RSI of 50.06, displaying a lack of directional momentum. Bank Nifty shows slightly better resilience at 64,552.90 with a mildly bullish RSI of 60.56, but remains range-bound without a definitive breakout from current levels.",
+    "options_analysis": "Options data reflects a balanced market structure with a neutral PCR of 1.0 on both indices. Max pain and strike concentrations show no clear directional dominance, pointing toward a mean-reverting or sideways morning session.",
+    "sentiment_analysis": "Institutional flows are neutral with FII/DII net at zero, and domestic broker recommendations highlight selective stock-specific rotation rather than broad index momentum. News flow focuses on earnings, index reshuffles, and defensive plays like gold rather than aggressive equity accumulation.",
+    "confluence_summary": "Despite positive early indications in Gift Nifty, technical indicators and option metrics are entirely neutral with lack of clear directional triggers. Therefore, standing aside with a NO TRADE stance protects capital until a decisive breakout or strong institutional volume emerges."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -18,12 +18,12 @@
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 40,
-    "risk_reward": "1:1",
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25932",
-      "25528"
+      "25663.17",
+      "26067.17"
     ],
-    "invalidation": "Clear breakdown below support or breakout above resistance with volume."
+    "invalidation": "Hourly close outside the 25,660 - 26,070 range with expanding volume."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -31,21 +31,22 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 45,
-    "risk_reward": "1:1",
+    "confidence_pct": 42,
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "64552",
+      "64000",
       "65000"
     ],
-    "invalidation": "Strong directional momentum breaking the morning range."
+    "invalidation": "Break and sustained trade beyond the current morning consolidation zone."
   },
   "what_to_watch": [
-    "Opening price action relative to Nifty resistance at 25,932",
-    "FII and DII cash and derivative flow updates during the session",
-    "Sectoral rotation in banking and technology stocks"
+    "FII/DII cash and derivatives net positioning shifts as the session progresses",
+    "Intraday price action around Nifty resistance at 26,067 and support at 25,663",
+    "Sectoral rotation, specifically banking and technology stock movements"
   ],
   "risk_factors": [
-    "Sharp volatility triggered by Asian market weakness",
-    "False breakouts in a range-bound pre-market structure"
+    "Sudden volatility spikes originating from volatile Asian markets like the Nikkei",
+    "Whipsaw movements typical of neutral PCR and flat EMA conditions",
+    "False breakouts in a range-bound mid-morning structure"
   ]
 }
