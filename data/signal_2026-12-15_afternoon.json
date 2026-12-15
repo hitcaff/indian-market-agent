@@ -1,0 +1,51 @@
+{
+  "session": "afternoon",
+  "date": "2026-12-15",
+  "timestamp": "14:30 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "US markets point to a positive opening with strong Dow and Nasdaq futures, though mixed Asian cues from Nikkei and Hang Seng offset global enthusiasm. Crude oil is steady near $77.49 and gold is seeing safe-haven bids, reflecting cautious global risk sentiment.",
+    "technical_analysis": "Nifty is trading flat at 25,941.25 right on its EMA9 and EMA21 convergence with a neutral RSI of 47.63, showing complete lack of directional momentum. Bank Nifty is similarly range-bound at 64,215.60 down 0.27%, lacking any aggressive intraday expansion.",
+    "options_analysis": "Derivatives data shows a balanced PCR of 1.0 indicating neutral positioning among option writers. Absence of clear Max Pain and OI concentration pins prices tightly near current pivot areas.",
+    "sentiment_analysis": "FII and DII flows are currently flat/neutral at \u20b90 Cr, removing institutional push from the afternoon trade. News flow remains stock-specific focusing on broker recommendations rather than broader macro drivers.",
+    "confluence_summary": "With technical indicators tightly bound to moving averages, neutral PCR, and lack of institutional flow at 14:30 IST, risk-reward does not favor fresh directional trades. Capital preservation is paramount as intraday ranges remain compressed."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "25820 - 26055",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 35,
+    "risk_reward": "0:0",
+    "key_levels_to_watch": [
+      "25820 Support",
+      "26055 Resistance"
+    ],
+    "invalidation": "Breakout above 26055 or breakdown below 25820 with high volume"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "64000 - 64500",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 35,
+    "risk_reward": "0:0",
+    "key_levels_to_watch": [
+      "64000 Support",
+      "64500 Resistance"
+    ],
+    "invalidation": "Decisive hourly close outside the current intraday consolidation range"
+  },
+  "what_to_watch": [
+    "Final hour institutional activity from FIIs and DIIs",
+    "Breakout attempts near Nifty resistance at 26,055",
+    "Bank Nifty response around the 64,200 pivot zone"
+  ],
+  "risk_factors": [
+    "Choppy, range-bound price action leading to theta decay in options",
+    "Sudden afternoon volatility spikes near the closing bell"
+  ]
+}
