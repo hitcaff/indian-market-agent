@@ -1,15 +1,15 @@
 {
   "session": "post_market",
   "date": "2026-12-16",
-  "timestamp": "17:21 IST",
-  "market_bias": "bearish",
-  "bias_strength": "moderate",
+  "timestamp": "22:11 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global cues are mixed to weak in Asia with GIFT Nifty down 1.02% at 25,666.70 and Nikkei/Hang Seng trading lower, while US futures (Dow and Nasdaq) point to a strong positive opening. Crude oil is up moderately at $76.91, and safe-haven Gold has retreated by 1.51%.",
-    "technical_analysis": "Nifty closed down 1.02% at 25,666.70 with an RSI of 44.47 indicating bearish momentum under a neutral market regime. Bank Nifty faced heavier selling, dropping 1.77% to 63,250.95 with an RSI of 34.42, pointing to sustained near-term weakness.",
-    "options_analysis": "Options metrics show a neutral Put-Call Ratio (PCR) of 1.0 for both indices, while max pain and specific strike OI data indicate balanced positioning ahead of major events. Overall option structure suggests a consolidation or range-bound behavior until a directional breakout occurs.",
-    "sentiment_analysis": "FII and DII net flows are currently flat/neutral at \u20b90 Cr. Broader market sentiment is cautious as domestic currency hits 92.11 against the US dollar and heavy institutional focus remains on selective stock fundamentals.",
-    "confluence_summary": "Due to the high-risk FED event day and confidence scores falling below the mandatory threshold, staying on the sidelines is the most prudent approach. Both Nifty and Bank Nifty setups warrant a 'NO TRADE' posture to avoid high volatility whipsaws."
+    "global_analysis": "US markets showed strong rebound momentum led by tech and chip stocks (Nasdaq up 1.46%, Dow up 0.70%), providing a positive offshore cushion. However, Asian indices remain mixed-to-weak with Nikkei (-1.11%) and Hang Seng (-1.68%) under pressure alongside a modest drop in Gift Nifty (-0.90%). Crude oil ticked up 2.43%, which adds a slight macro headwind for domestic inflation.",
+    "technical_analysis": "Both Nifty (25,666.70) and Bank Nifty (63,250.95) closed lower with intraday weakness, registering bearish RSI readings of 44.47 and 34.42 respectively. The market regime is strictly ranging with an ATR% of 1.12%, suggesting lack of directional conviction and a balanced battle between bulls and bears.",
+    "options_analysis": "Options data reflects a neutral stance with PCR hovering around 1.0. Max Pain and specific strike-wise OI data point to lack of heavy directional positioning, keeping options prone to time decay in this sideways range.",
+    "sentiment_analysis": "FII and DII flow data shows zero net activity, keeping institutional sentiment neutral. News flow highlights structural optimism for 2027 by global brokerages like Jefferies, balanced against near-term consolidation and stock-specific actions.",
+    "confluence_summary": "With a high-risk FED event day underway, combined with a ranging market regime and conflicting technical-global signals, capital preservation is paramount. Adhering to the proposed NO TRADE stance prevents exposure to event-driven whip-saw moves."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -20,10 +20,10 @@
     "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25484.63",
-      "25819.07"
+      "25,484 support",
+      "25,819 resistance"
     ],
-    "invalidation": "Post-event breakout above resistance or breakdown below support with high volume"
+    "invalidation": "Clear break and sustain outside the 25,480 - 25,970 range"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -34,19 +34,19 @@
     "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "63000",
-      "64000"
+      "62,800 support",
+      "63,800 resistance"
     ],
-    "invalidation": "Post-event breakout or breakdown outside the current consolidation range"
+    "invalidation": "Volatile breakout post-FED outcome"
   },
   "what_to_watch": [
-    "US Federal Reserve rate decision and accompanying commentary",
-    "USD/INR exchange rate movement around the 92.11 mark",
-    "FII/DII cash and derivative flow figures post-event"
+    "FOMC rate decision and commentary",
+    "Gift Nifty movement during Asian trading hours",
+    "FII/DII cash and derivative flow numbers"
   ],
   "risk_factors": [
-    "High market volatility due to the FED rate decision",
-    "Potential overnight gap-ups or gap-downs driven by global futures",
-    "Whipsaws in a ranging market regime"
+    "High volatility surrounding the FED event risk",
+    "False breakouts in a ranging market regime",
+    "Crude oil price fluctuations"
   ]
 }
