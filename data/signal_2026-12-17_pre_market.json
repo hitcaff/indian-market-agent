@@ -1,0 +1,52 @@
+{
+  "session": "pre_market",
+  "date": "2026-12-17",
+  "timestamp": "02:00 IST",
+  "market_bias": "bearish",
+  "bias_strength": "moderate",
+  "reasoning": {
+    "global_analysis": "U.S. markets closed strong with tech-led rallies in Nasdaq (+3.35%) and Dow (+1.46%) following robust chip sector performance. However, Asian indices face a drag with Nikkei (-1.11%) and Hang Seng (-1.68%) lower, while Gift Nifty indicates a gap-down opening of over 1% tracking regional weakness and rising crude oil prices (+3.63%).",
+    "technical_analysis": "Nifty is positioned near 25,666 with an RSI of 44.47, reflecting underlying bearish momentum within a ranging structure. Bank Nifty shows even weaker technicals with an RSI of 34.42, trading deeply in a corrective phase near 63,250 amid elevated ATR volatility.",
+    "options_analysis": "Options metrics show a neutral PCR of 1.0 for both indices, signaling a lack of strong directional conviction from option writers at this pre-market stage. Weekly expiry dynamics and high intraday volatility suggest potential range-bound chop rather than a clear directional breakout.",
+    "sentiment_analysis": "Institutional flows remain neutral with zero net prints, while global sentiment balances strong Wall Street tech momentum against sliding precious metals and higher crude prices. Corporate developments, including the Carlsberg IPO and prominent brokerage target updates, point to stock-specific rather than macro-driven buying.",
+    "confluence_summary": "Despite a positive lead from US tech futures, regional Asian markets and Gift Nifty point toward a sharp lower opening for Indian indices. With unfavorable risk-reward ratios below the 1.5 threshold and high volatility expected on weekly expiry, remaining flat is the prudent strategy."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 40,
+    "risk_reward": "1:0.75",
+    "key_levels_to_watch": [
+      "25562",
+      "25975"
+    ],
+    "invalidation": "Sustained break below support or clearance of overhead resistance with volume."
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 42,
+    "risk_reward": "1:1.35",
+    "key_levels_to_watch": [
+      "63000",
+      "63800"
+    ],
+    "invalidation": "Strong reversal candle formation near daily swing boundaries."
+  },
+  "what_to_watch": [
+    "Gift Nifty opening gap and initial 15-minute price action",
+    "Crude oil price movement impacting domestic macro stability",
+    "Weekly expiry option chain shifts and put-call buildup at open"
+  ],
+  "risk_factors": [
+    "High intraday volatility due to weekly options expiry",
+    "Divergence between strong US tech cues and weak Asian market peers",
+    "Spike in crude oil prices putting pressure on emerging market currencies"
+  ]
+}

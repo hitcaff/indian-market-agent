@@ -1,52 +1,52 @@
 {
-  "session": "post_market",
-  "date": "2026-12-16",
-  "timestamp": "22:11 IST",
-  "market_bias": "neutral",
-  "bias_strength": "weak",
+  "session": "pre_market",
+  "date": "2026-12-17",
+  "timestamp": "02:00 IST",
+  "market_bias": "bearish",
+  "bias_strength": "moderate",
   "reasoning": {
-    "global_analysis": "US markets showed strong rebound momentum led by tech and chip stocks (Nasdaq up 1.46%, Dow up 0.70%), providing a positive offshore cushion. However, Asian indices remain mixed-to-weak with Nikkei (-1.11%) and Hang Seng (-1.68%) under pressure alongside a modest drop in Gift Nifty (-0.90%). Crude oil ticked up 2.43%, which adds a slight macro headwind for domestic inflation.",
-    "technical_analysis": "Both Nifty (25,666.70) and Bank Nifty (63,250.95) closed lower with intraday weakness, registering bearish RSI readings of 44.47 and 34.42 respectively. The market regime is strictly ranging with an ATR% of 1.12%, suggesting lack of directional conviction and a balanced battle between bulls and bears.",
-    "options_analysis": "Options data reflects a neutral stance with PCR hovering around 1.0. Max Pain and specific strike-wise OI data point to lack of heavy directional positioning, keeping options prone to time decay in this sideways range.",
-    "sentiment_analysis": "FII and DII flow data shows zero net activity, keeping institutional sentiment neutral. News flow highlights structural optimism for 2027 by global brokerages like Jefferies, balanced against near-term consolidation and stock-specific actions.",
-    "confluence_summary": "With a high-risk FED event day underway, combined with a ranging market regime and conflicting technical-global signals, capital preservation is paramount. Adhering to the proposed NO TRADE stance prevents exposure to event-driven whip-saw moves."
+    "global_analysis": "U.S. markets closed strong with tech-led rallies in Nasdaq (+3.35%) and Dow (+1.46%) following robust chip sector performance. However, Asian indices face a drag with Nikkei (-1.11%) and Hang Seng (-1.68%) lower, while Gift Nifty indicates a gap-down opening of over 1% tracking regional weakness and rising crude oil prices (+3.63%).",
+    "technical_analysis": "Nifty is positioned near 25,666 with an RSI of 44.47, reflecting underlying bearish momentum within a ranging structure. Bank Nifty shows even weaker technicals with an RSI of 34.42, trading deeply in a corrective phase near 63,250 amid elevated ATR volatility.",
+    "options_analysis": "Options metrics show a neutral PCR of 1.0 for both indices, signaling a lack of strong directional conviction from option writers at this pre-market stage. Weekly expiry dynamics and high intraday volatility suggest potential range-bound chop rather than a clear directional breakout.",
+    "sentiment_analysis": "Institutional flows remain neutral with zero net prints, while global sentiment balances strong Wall Street tech momentum against sliding precious metals and higher crude prices. Corporate developments, including the Carlsberg IPO and prominent brokerage target updates, point to stock-specific rather than macro-driven buying.",
+    "confluence_summary": "Despite a positive lead from US tech futures, regional Asian markets and Gift Nifty point toward a sharp lower opening for Indian indices. With unfavorable risk-reward ratios below the 1.5 threshold and high volatility expected on weekly expiry, remaining flat is the prudent strategy."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 40,
-    "risk_reward": "1:0",
+    "risk_reward": "1:0.75",
     "key_levels_to_watch": [
-      "25,484 support",
-      "25,819 resistance"
+      "25562",
+      "25975"
     ],
-    "invalidation": "Clear break and sustain outside the 25,480 - 25,970 range"
+    "invalidation": "Sustained break below support or clearance of overhead resistance with volume."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 40,
-    "risk_reward": "1:0",
+    "confidence_pct": 42,
+    "risk_reward": "1:1.35",
     "key_levels_to_watch": [
-      "62,800 support",
-      "63,800 resistance"
+      "63000",
+      "63800"
     ],
-    "invalidation": "Volatile breakout post-FED outcome"
+    "invalidation": "Strong reversal candle formation near daily swing boundaries."
   },
   "what_to_watch": [
-    "FOMC rate decision and commentary",
-    "Gift Nifty movement during Asian trading hours",
-    "FII/DII cash and derivative flow numbers"
+    "Gift Nifty opening gap and initial 15-minute price action",
+    "Crude oil price movement impacting domestic macro stability",
+    "Weekly expiry option chain shifts and put-call buildup at open"
   ],
   "risk_factors": [
-    "High volatility surrounding the FED event risk",
-    "False breakouts in a ranging market regime",
-    "Crude oil price fluctuations"
+    "High intraday volatility due to weekly options expiry",
+    "Divergence between strong US tech cues and weak Asian market peers",
+    "Spike in crude oil prices putting pressure on emerging market currencies"
   ]
 }
