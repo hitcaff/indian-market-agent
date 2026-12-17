@@ -1,0 +1,51 @@
+{
+  "session": "post_market",
+  "date": "2026-12-17",
+  "timestamp": "17:52 IST",
+  "market_bias": "bullish",
+  "bias_strength": "moderate",
+  "reasoning": {
+    "global_analysis": "US markets are showing strong momentum with Dow and Nasdaq futures rallying sharply by +1.45% and +2.95% respectively. Asian peers like Nikkei (+2.99%) are heavily positive, offering solid tailwinds for the next opening session despite flat Gift Nifty pricing.",
+    "technical_analysis": "Nifty sits at 25,660.25 with an extremely oversold RSI of 3.45, indicating high potential for a mean-reversion bounce. Bank Nifty is similarly oversold at RSI 20.16 while posting a +0.52% gain, showing relative resilience at the 63,579 level.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced writing post-weekly expiry. While exact max pain and strike OI data are flatlined in current metrics, the oversold technical posture suggests downside exhaustion.",
+    "sentiment_analysis": "FII and DII flows are neutral for the session, but upbeat brokerage notes on private banks (HDFC Bank, ICICI Bank) and robust global tech earnings (Accenture) support institutional buying interest. Broader market participation remains healthy with multiple stocks hitting highs.",
+    "confluence_summary": "Although the session has closed and the proposed trades recommend 'NO TRADE' due to intraday neutrality on expiry, the extreme oversold RSI conditions coupled with stellar global cues set up a strong potential bullish reversal setup for tomorrow's opening."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25517.55",
+      "25741.30"
+    ],
+    "invalidation": "Market hours are closed; fresh setup required for the next pre-open."
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63500",
+      "64000"
+    ],
+    "invalidation": "Market hours are closed; fresh setup required for the next pre-open."
+  },
+  "what_to_watch": [
+    "Gift Nifty movement during Asian morning hours",
+    "FII/DII cash and derivatives provisional data flow",
+    "Follow-through buying in private sector heavyweights like HDFC Bank"
+  ],
+  "risk_factors": [
+    "Post-expiry volatility contraction or sudden trend reversals",
+    "Crude oil hovering near $80/barrel putting pressure on margins"
+  ]
+}
