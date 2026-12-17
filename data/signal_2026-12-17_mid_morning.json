@@ -1,0 +1,52 @@
+{
+  "session": "mid_morning",
+  "date": "2026-12-17",
+  "timestamp": "11:50 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global markets present a mixed picture with strong Asian equities (Nikkei up over 2.8%) and positive US futures (Nasdaq up 2.3%), offset by rising crude oil prices (+2.14%) pressurizing Indian bonds and currency. Brent surging fans inflation worries, causing the rupee to drop against the US dollar.",
+    "technical_analysis": "Nifty is trading flat around 25,586 with extreme oversold RSI levels (2.74), testing immediate supports near 25,489. Bank Nifty shows similar oversold conditions with an RSI of 8.3 while holding a slight positive change of +0.19%, reflecting consolidation near critical pivot zones.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, indicating balanced open interest between puts and calls. Given that today is weekly expiry, options decay and sudden gamma spikes pose structural risks without clear directional OI build-up.",
+    "sentiment_analysis": "FII and DII flows are neutral, while domestic news highlights headwinds from rising crude, bond slips, and wealth erosion in select legacy counters. Stock-specific action remains robust with brokerage upgrades on private banks and corporate expansions.",
+    "confluence_summary": "Despite deeply oversold RSI readings hinting at a mean-reverting bounce, the lack of directional confirmation from option chains, combined with weekly expiry volatility and crude-led macro pressures, dictates a disciplined 'NO TRADE' stance."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 30,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25489.0",
+      "25651.6"
+    ],
+    "invalidation": "Clean breakout or breakdown from the 25489 - 25651 range with volume expansion."
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 30,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63000",
+      "63700"
+    ],
+    "invalidation": "Decisive move out of the current morning consolidation bracket."
+  },
+  "what_to_watch": [
+    "Weekly expiry afternoon theta decay and gamma moves",
+    "Crude oil price trajectory and its impact on the INR",
+    "FII/DII flow shift in the post-noon session"
+  ],
+  "risk_factors": [
+    "High intraday volatility due to weekly expiry structure",
+    "Spiking Brent crude feeding into domestic inflation and bond yields",
+    "False breakouts driven by extreme oversold RSI conditions"
+  ]
+}
