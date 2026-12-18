@@ -1,33 +1,33 @@
 {
   "session": "post_market",
-  "date": "2026-12-17",
-  "timestamp": "17:52 IST",
-  "market_bias": "bullish",
-  "bias_strength": "moderate",
+  "date": "2026-12-18",
+  "timestamp": "20:57 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "US markets are showing strong momentum with Dow and Nasdaq futures rallying sharply by +1.45% and +2.95% respectively. Asian peers like Nikkei (+2.99%) are heavily positive, offering solid tailwinds for the next opening session despite flat Gift Nifty pricing.",
-    "technical_analysis": "Nifty sits at 25,660.25 with an extremely oversold RSI of 3.45, indicating high potential for a mean-reversion bounce. Bank Nifty is similarly oversold at RSI 20.16 while posting a +0.52% gain, showing relative resilience at the 63,579 level.",
-    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced writing post-weekly expiry. While exact max pain and strike OI data are flatlined in current metrics, the oversold technical posture suggests downside exhaustion.",
-    "sentiment_analysis": "FII and DII flows are neutral for the session, but upbeat brokerage notes on private banks (HDFC Bank, ICICI Bank) and robust global tech earnings (Accenture) support institutional buying interest. Broader market participation remains healthy with multiple stocks hitting highs.",
-    "confluence_summary": "Although the session has closed and the proposed trades recommend 'NO TRADE' due to intraday neutrality on expiry, the extreme oversold RSI conditions coupled with stellar global cues set up a strong potential bullish reversal setup for tomorrow's opening."
+    "global_analysis": "Global markets present a mixed-to-positive picture with strong rallies in Asian equities (Nikkei +4.22%) and solid gains in US futures (Dow +1.54%, Nasdaq +1.00%). However, surging crude oil prices and a cooling AI rally pose minor headwinds to broader risk sentiment.",
+    "technical_analysis": "Nifty 50 closed flat at 25,728.55 with an oversold RSI of 20.11, while Bank Nifty stands at 63,909.60 with a mildly bearish RSI of 36.6. Both indices remain in a ranging market regime with neutral trend structures and no definitive directional breakout.",
+    "options_analysis": "Options data reflects a neutral PCR of 1.0 for both Nifty and Bank Nifty, indicating equilibrium between option writers. Max pain and strike-specific concentrations show lack of aggressive positioning ahead of the weekend.",
+    "sentiment_analysis": "Institutional flows remain neutral with negligible net activity, while corporate news highlights robust real estate investments and selective brokerage upgrades like HDFC Bank and Bajaj Finance. Overall market sentiment is cautious following a weekly loss driven by rising crude prices.",
+    "confluence_summary": "Despite positive global cues, domestic technical indicators show ranging behavior, oversold RSI conditions without momentum confirmation, and neutral option metrics. Consequently, staying on the sidelines with a 'NO TRADE' stance is the most prudent approach."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25517.55",
-      "25741.30"
+      "25574.7",
+      "25851.0"
     ],
-    "invalidation": "Market hours are closed; fresh setup required for the next pre-open."
+    "invalidation": "Breakout above 25851 or breakdown below 25574 with volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
@@ -35,17 +35,17 @@
     "risk_reward": "1:0",
     "key_levels_to_watch": [
       "63500",
-      "64000"
+      "64300"
     ],
-    "invalidation": "Market hours are closed; fresh setup required for the next pre-open."
+    "invalidation": "Decisive move out of the current consolidation range"
   },
   "what_to_watch": [
-    "Gift Nifty movement during Asian morning hours",
-    "FII/DII cash and derivatives provisional data flow",
-    "Follow-through buying in private sector heavyweights like HDFC Bank"
+    "Crude oil price movements and their impact on domestic inflation sentiment",
+    "FII and DII cash and derivative flow data at the start of next week",
+    "Opening reaction of GIFT Nifty relative to global cues"
   ],
   "risk_factors": [
-    "Post-expiry volatility contraction or sudden trend reversals",
-    "Crude oil hovering near $80/barrel putting pressure on margins"
+    "Sudden geopolitical or macro headlines affecting global indices",
+    "Intraday chop and false breakouts within the established range"
   ]
 }
