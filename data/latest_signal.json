@@ -1,15 +1,15 @@
 {
-  "session": "mid_morning",
+  "session": "post_market",
   "date": "2026-12-21",
-  "timestamp": "11:30 IST",
+  "timestamp": "23:48 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global cues are generally positive with strong rallies in US futures led by Nasdaq (+3.26%) and Dow (+0.97%), alongside positive Asian peers like Nikkei and Hang Seng. However, Gift Nifty is trading in the negative (-0.55%), showing a decoupling between domestic weakness and broader global strength.",
-    "technical_analysis": "Both Nifty (25,590.00) and Bank Nifty (63,143.75) are experiencing intraday pullbacks of -0.54% and -1.20% respectively, with RSI readings entering deeply oversold territory at 15.27 and 29.2. Despite the oversold conditions, the market regime is ranging with flat EMA alignments, signaling a lack of strong directional momentum.",
-    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting a balanced positioning between puts and calls without aggressive skew. Max pain and option strike data show no definitive directional bias currently.",
-    "sentiment_analysis": "FII and DII flow data are currently neutral at zero net activity, while localized sentiment is weighed down by large block deals and drops in high-profile stocks like Adani Enterprises. Stock-specific action remains mixed with defensive buying in select sectors like defense and banking.",
-    "confluence_summary": "Although Nifty and Bank Nifty are flashing deeply oversold RSI levels that hint at a potential mean-reversion bounce, the lack of directional trend confirmation, neutral PCR, and flat EMAs advise patience. Therefore, maintaining a NO TRADE stance until a clear breakout or reversal confirmation emerges is the prudent approach."
+    "global_analysis": "Global markets present a mixed picture with strong US indices (Dow Futures +1.29%, Nasdaq Futures +2.66%) and positive Asian cues like Nikkei (+2.80%) and Hang Seng (+1.56%). However, Gift Nifty indicates a gap-down opening of 0.65%, highlighting a disconnect between domestic and international momentum.",
+    "technical_analysis": "Nifty closed at 25,562.55 down 0.65% with an extremely oversold RSI of 14.39, while Bank Nifty plunged 1.57% to 62,906.95 with an RSI of 26.43. Both indices are range-bound with neutral trend classifications, indicating potential mean-reversion setups despite heavy selling pressure.",
+    "options_analysis": "Options metrics show a neutral PCR of 1.0 for both Nifty and Bank Nifty. With max pain and strike-specific OI data unavailable in the feed, precision strike selection remains constrained, necessitating caution.",
+    "sentiment_analysis": "FII and DII net flows are neutral at \u20b90 Cr, reflecting holiday-thinned or cautious institutional positioning. News flow highlights a sharp 1,000-point rout in Bank Nifty led by PSU banks, alongside selective brokerage upgrades for stocks like HDFC Bank and Bajaj Finance.",
+    "confluence_summary": "Despite severely oversold technical conditions on both Nifty and Bank Nifty, conflicting global cues and a lack of clear institutional backing dictate a 'NO TRADE' stance for the opening session. Patience is warranted until price action confirms a reversal from key support zones."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -17,13 +17,13 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 40,
-    "risk_reward": "0:0",
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25507 Support",
-      "25717 Resistance"
+      "25476.55",
+      "25704.85"
     ],
-    "invalidation": "Clean break below 25,500 or sharp recovery above 25,700"
+    "invalidation": "Market breaks out of the ranging regime with high volume confluence."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -31,21 +31,21 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 40,
-    "risk_reward": "0:0",
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "63000 Psychological Support",
-      "63500 Resistance"
+      "62500",
+      "63500"
     ],
-    "invalidation": "Decisive move out of the current consolidation range"
+    "invalidation": "Continuation of heavy banking sector liquidation breaching psychological supports."
   },
   "what_to_watch": [
-    "Intraday price action around Nifty support at 25,507",
-    "Recovery attempts or persistent selling in heavyweight counters like Adani Enterprises and HDFC Bank",
-    "FII/DII cash and derivatives flow updates as the session progresses"
+    "Gift Nifty vs actual market opening gap persistence",
+    "Recovery attempt in PSU and Private Banking counters following the sharp 1,000-point drop",
+    "FII/DII cash and derivatives data post market open"
   ],
   "risk_factors": [
-    "Deeply oversold RSI can trigger sharp counter-trend relief rallies without warning",
-    "Divergence between positive global tech/equity futures and weak domestic sentiment"
+    "Extended oversold momentum pushing indices lower despite low RSI readings",
+    "Global market decoupling from Gift Nifty indicators"
   ]
 }
