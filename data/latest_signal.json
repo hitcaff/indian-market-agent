@@ -1,51 +1,51 @@
 {
   "session": "post_market",
-  "date": "2026-12-21",
-  "timestamp": "23:48 IST",
-  "market_bias": "neutral",
-  "bias_strength": "weak",
+  "date": "2026-12-22",
+  "timestamp": "23:55 IST",
+  "market_bias": "bearish",
+  "bias_strength": "moderate",
   "reasoning": {
-    "global_analysis": "Global markets present a mixed picture with strong US indices (Dow Futures +1.29%, Nasdaq Futures +2.66%) and positive Asian cues like Nikkei (+2.80%) and Hang Seng (+1.56%). However, Gift Nifty indicates a gap-down opening of 0.65%, highlighting a disconnect between domestic and international momentum.",
-    "technical_analysis": "Nifty closed at 25,562.55 down 0.65% with an extremely oversold RSI of 14.39, while Bank Nifty plunged 1.57% to 62,906.95 with an RSI of 26.43. Both indices are range-bound with neutral trend classifications, indicating potential mean-reversion setups despite heavy selling pressure.",
-    "options_analysis": "Options metrics show a neutral PCR of 1.0 for both Nifty and Bank Nifty. With max pain and strike-specific OI data unavailable in the feed, precision strike selection remains constrained, necessitating caution.",
-    "sentiment_analysis": "FII and DII net flows are neutral at \u20b90 Cr, reflecting holiday-thinned or cautious institutional positioning. News flow highlights a sharp 1,000-point rout in Bank Nifty led by PSU banks, alongside selective brokerage upgrades for stocks like HDFC Bank and Bajaj Finance.",
-    "confluence_summary": "Despite severely oversold technical conditions on both Nifty and Bank Nifty, conflicting global cues and a lack of clear institutional backing dictate a 'NO TRADE' stance for the opening session. Patience is warranted until price action confirms a reversal from key support zones."
+    "global_analysis": "U.S. markets faced sharp selling led by a 1.81% drop in Nasdaq and heavy tech declines (Nvidia down 5%, AMD down 8%) due to new chip export curbs reviving AI trade concerns. Asian markets are mixed with Gift Nifty indicating a soft opening, while crude oil climbed nearly 3% to $84.37.",
+    "technical_analysis": "Nifty closed at 25,465.20 (-0.38%) with an RSI of 20.2, indicating deeply oversold conditions that could spark a mean-reversion bounce. Bank Nifty closed at 62,739.00 (-0.27%) with an RSI of 36.01, maintaining a bearish tilt below key moving average structures.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced positioning without extreme fear or greed in the options chain. Max pain and strike-specific OI data points are flat, suggesting traders are awaiting clearer directional triggers from global tech sentiment.",
+    "sentiment_analysis": "FII and DII net institutional flows are neutral for the session, while news flow highlights global tech selloffs and regulatory probes domestically. Investor sentiment is cautious as higher crude prices and semiconductor export restrictions weigh on risk assets.",
+    "confluence_summary": "Despite Nifty being technically oversold with an RSI near 20, the severe drag from global tech selloffs and rising crude prices creates a defensive environment. As confidence remains capped below the risk threshold, staying flat is the prudent approach until intraday price action confirms a sustainable bottom."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 60,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25476.55",
-      "25704.85"
+      "25272",
+      "25634"
     ],
-    "invalidation": "Market breaks out of the ranging regime with high volume confluence."
+    "invalidation": "Breakout above immediate resistance with strong volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 60,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "62500",
-      "63500"
+      "62000",
+      "63200"
     ],
-    "invalidation": "Continuation of heavy banking sector liquidation breaching psychological supports."
+    "invalidation": "Strong impulsive move clearing daily moving averages"
   },
   "what_to_watch": [
-    "Gift Nifty vs actual market opening gap persistence",
-    "Recovery attempt in PSU and Private Banking counters following the sharp 1,000-point drop",
-    "FII/DII cash and derivatives data post market open"
+    "Follow-through selling in U.S. tech and Asian semiconductor stocks",
+    "Crude oil price stability near $84.37/barrel",
+    "Intraday price action around Nifty support at 25,272"
   ],
   "risk_factors": [
-    "Extended oversold momentum pushing indices lower despite low RSI readings",
-    "Global market decoupling from Gift Nifty indicators"
+    "Sharp gap-down opening driven by global tech weakness",
+    "Volatility expansion due to oversold RSI bounce attempts"
   ]
 }
