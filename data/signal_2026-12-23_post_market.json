@@ -1,15 +1,15 @@
 {
   "session": "post_market",
   "date": "2026-12-23",
-  "timestamp": "18:36 IST",
+  "timestamp": "23:49 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global cues present a mixed picture with modest gains in US index futures like Dow (+0.33%) offsetting sharp declines in Asian markets like Nikkei (-2.02%). Meanwhile, Brent crude falling 2.72% to $82.05 provides some relief for the domestic economy against import-heavy inflationary pressures.",
-    "technical_analysis": "Both Nifty 50 (25,526.00) and Bank Nifty (62,990.50) are trading neutral with RSI indicators deep in oversold territory at 25.22 and 29.19 respectively. Despite the oversold reading, lack of immediate momentum confirmation keeps the near-term trend range-bound.",
-    "options_analysis": "PCR stands neutral at 1.0 for both indices, reflecting a balanced tug-of-war between option writers without a clear directional bias. Max Pain and specific strikes require closer morning open confirmation as absolute liquidity shifts closer to expiry.",
-    "sentiment_analysis": "FII and DII net flows remain flat at \u20b90 Cr for the session, while broader news highlights year-end portfolio adjustments and selective sectoral withdrawals. Stock-specific action remains robust with brokerages recommending fundamentally strong picks like HDFC Bank and Bajaj Finance.",
-    "confluence_summary": "Although technical indicators show oversold conditions on both major indices, the lack of directional conviction from FII flows and mixed global cues advocate for a disciplined 'NO TRADE' stance. Capital preservation takes priority until a clean breakout past immediate resistance or support materializes."
+    "global_analysis": "Global cues present a mixed picture with modest gains in US futures (Dow +0.29%, Nasdaq +0.73%) and a strong Hong Kong market (+2.67%), offset by minor drops in Gift Nifty and Nikkei. Crude oil sliding 3.39% to $81.48 provides macro relief for the Indian economy, supporting local bond buying.",
+    "technical_analysis": "Both Nifty (25,526.00) and Bank Nifty (62,990.50) are trading neutral with RSI indicators flashing oversold conditions at 25.22 and 29.19 respectively. Despite the trending regime flag, prices are currently flat against their EMA levels, lacking immediate directional momentum.",
+    "options_analysis": "Options data reflects a neutral PCR of 1.0 for both indices, indicating equilibrium between put and call writers. Zero values reported for Max Pain and strike-specific open interest necessitate caution until clearer institutional positioning emerges.",
+    "sentiment_analysis": "FII and DII net flows are flat at \u20b90 Cr, showing lack of aggressive institutional participation ahead of global holidays. News flow centers on SEBI's regulatory clampdown on unregistered investment advisors and selective stock recommendations by brokerages like ICICI Securities and Emkay Global.",
+    "confluence_summary": "Despite oversold RSI levels pointing to a potential mean-reversion bounce, the lack of directional momentum, neutral PCR, and flat institutional flows support staying on the sidelines. Therefore, maintaining a 'NO TRADE' stance is prudent until prices test key support or resistance zones with volume confirmation."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -23,7 +23,7 @@
       "25383.6 Support",
       "25597.2 Resistance"
     ],
-    "invalidation": "Clean hourly breakout above resistance or breakdown below support."
+    "invalidation": "A decisive break and close outside the 25383 - 25597 range with volume expansion."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -35,17 +35,17 @@
     "risk_reward": "1:0",
     "key_levels_to_watch": [
       "62500 Support",
-      "63200 Resistance"
+      "63500 Resistance"
     ],
-    "invalidation": "Strong momentum expansion outside the current consolidation range."
+    "invalidation": "Breakout past immediate intraday consolidation boundaries."
   },
   "what_to_watch": [
-    "Opening price action relative to Nifty resistance at 25,597.2",
-    "FII and DII cash and derivatives net positioning shifts",
-    "Global market reactions to upcoming year-end holiday liquidity drains"
+    "FII/DII cash and derivatives trading activity for signs of institutional accumulation",
+    "Crude oil price stability below $82/bbl and its impact on domestic bond yields",
+    "Price reaction near Nifty support at 25,383 and resistance at 25,597"
   ],
   "risk_factors": [
-    "Choppy, range-bound price action causing option decay",
-    "Sudden volatility spikes due to year-end institutional squaring off"
+    "Low holiday-season liquidity increasing susceptibility to sudden whip-saws",
+    "Oversold RSI conditions can sometimes result in prolonged sideways drift rather than sharp reversals"
   ]
 }
