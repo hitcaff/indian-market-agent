@@ -1,19 +1,19 @@
 {
   "session": "post_market",
   "date": "2026-12-24",
-  "timestamp": "18:44 IST",
+  "timestamp": "21:28 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global indices present a mixed picture with positive US and Asian futures offsetting the weakness in Gift Nifty (-0.96%). Crude oil remains elevated near $80.65, putting pressure on macroeconomic indicators like the rupee, while gold shows safe-haven demand.",
-    "technical_analysis": "Nifty closed down at 25,280.40 with an extremely oversold RSI of 10.67, while Bank Nifty stands at 62,977.10 with an RSI of 17.52. Despite deeply oversold momentum indicators, the ranging market regime and lack of trending structure suggest caution against immediate counter-trend entries.",
-    "options_analysis": "Options metrics reflect a neutral stance with a PCR of 1.0, indicating balanced positioning between bulls and bears following the weekly expiry session. Open interest distribution does not show aggressive directional accumulation at this juncture.",
-    "sentiment_analysis": "FII and DII net flows are neutral for the session, while headline news highlights currency pressure from oil prices and broader defensive posture in select financial segments. Sectoral rotation remains active with Pharma outperforming and select banking names drawing analyst coverage.",
-    "confluence_summary": "Although both indices are flashing deeply oversold RSI conditions, the overall market regime is ranging with insufficient technical confluence to initiate fresh positional direction. Maintaining a 'NO TRADE' stance preserves capital until clearer price action or trend emergence occurs."
+    "global_analysis": "Global markets present a mixed picture with positive momentum in US indices driven by a potential Santa Claus rally, while Asian peers like Nikkei and Gift Nifty trade lower. Crude oil remains subdued around $80.76, providing some relief to Indian macro dynamics despite a sharp weekly fall in the rupee.",
+    "technical_analysis": "Both Nifty 50 (25,280.40) and Bank Nifty (62,977.10) closed flat to lower with severely oversold RSI readings near 10.67 and 17.52 respectively. However, the ranging market regime with an ATR% of 1.05% and flat moving averages indicates a lack of directional commitment.",
+    "options_analysis": "Options metrics show a neutral PCR of 1.0 with flat max pain and undefined immediate support/resistance strikes from the baseline data. This points to a balanced positioning setup ahead of the next session without a clear gamma squeeze or directional heavy-unwinding bias.",
+    "sentiment_analysis": "FII and DII activity stands neutral for the session, though broader market sentiment reflects caution due to ongoing foreign selling pressures and recent geopolitical headlines. Domestic news highlights regulatory moves around AI and insider trading alongside corporate updates.",
+    "confluence_summary": "Despite deeply oversold RSI levels pointing to potential mean reversion, the absence of a confirmed trend, neutral PCR, and lack of clear FII participation warrant capital preservation. Therefore, staying on the sidelines with a 'NO TRADE' stance is the most prudent strategy."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
@@ -23,11 +23,11 @@
       "25190.18",
       "25433.43"
     ],
-    "invalidation": "Breakout of the current ranging channel with volume expansion"
+    "invalidation": "Clear breakout above 25433 or breakdown below 25190 with volume expansion."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
@@ -37,16 +37,16 @@
       "62500",
       "63500"
     ],
-    "invalidation": "Decisive daily close outside the current consolidation band"
+    "invalidation": "Decisive breach of current consolidation boundaries."
   },
   "what_to_watch": [
-    "Follow-through direction of Gift Nifty in upcoming sessions",
-    "FII and DII cash and derivatives flow data post-expiry",
-    "Crude oil price stability around the $80/barrel mark"
+    "Gift Nifty gap-up or gap-down opening cues relative to US holiday close",
+    "FII cash and derivatives flow data for institutional positioning changes",
+    "Intraday price action around Nifty support at 25,190 and resistance at 25,433"
   ],
   "risk_factors": [
-    "High volatility associated with post-expiry adjustments",
-    "Macro headwinds from weakening rupee and elevated bond yields",
-    "False breakout risks in a ranging market regime"
+    "High volatility due to holiday-thinned global liquidity conditions",
+    "Sudden shifts in currency movements affecting the rupee",
+    "Oversold RSI trap where the market could extend losses despite statistical extremes"
   ]
 }
