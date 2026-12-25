@@ -1,51 +1,51 @@
 {
-  "session": "mid_morning",
+  "session": "post_market",
   "date": "2026-12-25",
-  "timestamp": "12:12 IST",
+  "timestamp": "18:33 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global cues present a mixed picture with positive US futures (Dow +0.78%, Nasdaq +0.46%) contrasting against negative sentiment in Asian markets like Nikkei (-0.55%). Gift Nifty points to a weaker opening or ongoing pressure at 25,280 (-0.96%).",
-    "technical_analysis": "Both Nifty (25,280) and Bank Nifty (62,977) are showing extremely oversold RSI readings at 10.67 and 17.52 respectively, but the market regime is firmly ranging with neutral trend signals. Price action is hovering tightly around EMA9/EMA21 without a clear directional breakout.",
-    "options_analysis": "PCR stands neutral at 1.0 for both indices, indicating a balanced distribution of open interest between puts and calls. Lack of specific max pain or high-strike concentration data points to a non-directional consolidation phase.",
-    "sentiment_analysis": "Institutional activity shows neutral flows with FII and DII net at \u20b90 Cr. News flow is muted with holiday observance in major western markets like the US (Christmas), subduing institutional participation.",
-    "confluence_summary": "Despite deeply oversold RSI levels suggesting a potential mean-reversion bounce, the lack of directional momentum, ranging regime, and holiday-thinned liquidity argue against aggressive positioning. Maintaining a NO TRADE stance protects capital in this chop."
+    "global_analysis": "Global indices present a mixed picture with US futures trading mildly positive while Asian peers like Nikkei face downward pressure. Crude oil remains subdued near $80.93, offering a neutral backdrop for Indian equities without major imported inflation pressures.",
+    "technical_analysis": "Both Nifty (25,280.40) and Bank Nifty (62,977.10) are exhibiting deeply oversold RSI levels near 10.67 and 17.52 respectively, alongside ranging market regimes with ATR% at 1.05%. Despite the oversold momentum, lack of clear trend alignment keeps technical setups non-actionable.",
+    "options_analysis": "PCR stands at a balanced 1.0 for both indices, signaling an equilibrium between puts and calls. Max pain and option strike concentrations reflect a neutral consolidation zone with absence of extreme directional positioning.",
+    "sentiment_analysis": "FII and DII activity reads flat with \u20b90 net flows, keeping institutional sentiment neutral. News flow highlights sector-specific developments including cybersecurity scrutiny on select public sector banks and end-of-year wealth reviews.",
+    "confluence_summary": "Although technical indicators show extreme oversold conditions, the absence of directional momentum, neutral options data, and flat institutional flows advise patience. Maintaining a NO TRADE stance until confirmation of trend reversal or support stabilization emerges."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 30,
-    "risk_reward": "1:0",
+    "confidence_pct": 35,
+    "risk_reward": "0:0",
     "key_levels_to_watch": [
-      "25190 support",
-      "25433 resistance"
+      "25190",
+      "25433"
     ],
-    "invalidation": "Clean breakout above 25433 or breakdown below 25190 on volume"
+    "invalidation": "Strong hourly candle close outside the 25190-25433 range with high volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "00000 - 00000",
+    "entry_zone": "0 - 0",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 30,
-    "risk_reward": "1:0",
+    "confidence_pct": 35,
+    "risk_reward": "0:0",
     "key_levels_to_watch": [
-      "62500 support",
-      "63500 resistance"
+      "62500",
+      "63500"
     ],
-    "invalidation": "Break of the immediate morning range with high volume expansion"
+    "invalidation": "Break and sustained trade below crucial support zone or above immediate resistance"
   },
   "what_to_watch": [
-    "Holiday-induced low volume and erratic price spikes",
-    "Price reaction around Nifty support at 25,190",
-    "Any sudden shifts in global currency pairs like the Rupee hovering near 92-94/$"
+    "FII and DII cash and derivative flow resumption post holiday lull",
+    "Price action around immediate support levels 25190 (Nifty) and 62500 (Bank Nifty)",
+    "News updates regarding cybersecurity incidents impacting banking stocks"
   ],
   "risk_factors": [
-    "Whipsaw risk due to extremely oversold RSI interacting with a flat ranging regime",
-    "Thin holiday liquidity causing false breakouts"
+    "Choppy range-bound price action causing whipsaws due to deeply oversold RSI",
+    "Unanticipated holiday-thinned global market volatility"
   ]
 }
