@@ -1,0 +1,51 @@
+{
+  "session": "pre_market",
+  "date": "2026-12-29",
+  "timestamp": "03:15 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global markets are trading with a weak bias, pressured by negative cues from US and Asian indices due to geopolitical jitters and rising Treasury yields. Gift Nifty indicates a gap-down opening near 25,390, mirroring overnight losses in Dow and Nasdaq futures. Crude oil remains subdued around $80, providing some relief on the imported inflation front.",
+    "technical_analysis": "Nifty is showing weak technical momentum with an RSI of 33.28, hovering just above immediate support levels around 25,165. Conversely, Bank Nifty is displaying divergence, trading higher at 63,391.75 with an overbought RSI of 78.6, indicating potential consolidation or mean reversion.",
+    "options_analysis": "Options data reflects a neutral stance with a PCR of 1.0 across both indices, suggesting a lack of aggressive directional bets prior to the open. With max pain and strike concentrations currently flat or undefined, market participants are expected to wait for initial price action near key supports and resistances.",
+    "sentiment_analysis": "FII and DII net flows are flat at zero, pointing to muted institutional participation at the start of the week. News flow is mixed, featuring cautious sentiment over US-China tensions alongside stock-specific brokerage upgrades for counters like HDFC Bank and Bajaj Finance.",
+    "confluence_summary": "Conflicting signals between a weak, gap-down Nifty and an overbought Bank Nifty, combined with neutral options data and sub-threshold model confidence, dictate a disciplined 'NO TRADE' stance. Capital preservation is paramount until clear intraday price trends emerge and test critical index boundaries."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25165.75",
+      "25392.85"
+    ],
+    "invalidation": "Model confidence below 65% threshold"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63000",
+      "63800"
+    ],
+    "invalidation": "Model confidence below 65% threshold"
+  },
+  "what_to_watch": [
+    "Opening price action relative to Gift Nifty gap-down indication at 25,390",
+    "Sustainability of Bank Nifty above 63,390 despite overbought RSI conditions",
+    "FII/DII cash and derivatives flow data during early morning trade"
+  ],
+  "risk_factors": [
+    "Whipsaw movements due to divergence between Nifty (weak RSI) and Bank Nifty (overbought RSI)",
+    "Sudden intraday volatility stemming from global macro headline risks"
+  ]
+}
