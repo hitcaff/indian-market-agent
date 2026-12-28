@@ -1,33 +1,33 @@
 {
-  "session": "post_market",
-  "date": "2026-12-25",
-  "timestamp": "21:32 IST",
+  "session": "mid_morning",
+  "date": "2026-12-28",
+  "timestamp": "12:40 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global indices show a mixed picture with US futures (Dow and Nasdaq) posting modest gains, while Gift Nifty indicates a gap-down opening of around 0.96% following prior sessions. Asian markets like Nikkei and Hang Seng are relatively stable, keeping overall external cues balanced.",
-    "technical_analysis": "Both Nifty 50 (25,280.40) and Bank Nifty (62,977.10) are in a ranging market regime with a neutral trend. Crucially, RSI levels have dropped deeply into oversold territory at 10.67 for Nifty and 17.52 for Bank Nifty, signaling potential mean-reversion exhaustion rather than an immediate continuation trigger.",
-    "options_analysis": "Options data points to a neutral PCR of 1.0 with flat metrics across max pain and strike supports, reflecting holiday-thinned participation and a lack of aggressive directional positioning by institutional writers.",
-    "sentiment_analysis": "FII and DII net flows are flat due to the holiday session, while market news highlights specific sectoral developments, including upcoming PSU dividend records and banking cybersecurity watch items. Overall sentiment remains subdued and range-bound.",
-    "confluence_summary": "Despite deeply oversold RSI readings, the lack of directional institutional flow, flat options metrics, and a ranging market regime warrant staying on the sidelines. We validate the NO TRADE stance to avoid false breakdowns in a holiday-thinned environment."
+    "global_analysis": "Asian markets are largely trading in the red with Hang Seng down over 1% and regional tech sentiment dampened by chip export curbs. US index futures (Nasdaq down 0.76%) are also pointing toward a softer global risk appetite.",
+    "technical_analysis": "Nifty 50 is hovering around 25,295 with a flat change, showing extreme oversold RSI levels (18.09) on the given timeframe despite a neutral trend. Bank Nifty is consolidating near 62,927 with an RSI of 52.17, lacking clear directional momentum in this mid-morning session.",
+    "options_analysis": "PCR stands at 1.0 for both indices, pointing towards a balanced distribution of open interest between puts and calls. Lack of granular max pain or strike-wise OI data further reinforces a range-bound expectation.",
+    "sentiment_analysis": "FII and DII net flows are flat, reflecting a typical year-end holiday lull with subdued institutional participation. Market news highlights steady domestic IPO momentum alongside sector-specific cooling tests.",
+    "confluence_summary": "With conflicting global tech pressures offset by domestic consolidation and flat institutional flows, there is insufficient directional edge. Maintaining a NO TRADE stance protects capital in this low-conviction environment."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 30,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25190.18",
-      "25433.43"
+      "25181",
+      "25391"
     ],
-    "invalidation": "Clear break and sustain outside the 25099 - 25586 range"
+    "invalidation": "Clean breakout above 25391 or breakdown below 25181 with volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
@@ -35,17 +35,17 @@
     "risk_reward": "1:0",
     "key_levels_to_watch": [
       "62500",
-      "63500"
+      "63200"
     ],
-    "invalidation": "Volatile breakout outside current consolidation bounds"
+    "invalidation": "Decisive directional shift or trendline break in Bank Nifty"
   },
   "what_to_watch": [
-    "Gift Nifty movement closer to Monday morning opening bell",
-    "Price reaction around Nifty support at 25,190 and Bank Nifty support at 62,500",
-    "Cybersecurity headlines affecting banking sector stocks like Bank of Maharashtra and Indian Bank"
+    "European market opening trends",
+    "Intraday price action around Nifty support at 25,181",
+    "Volume expansion in banking heavyweights"
   ],
   "risk_factors": [
-    "Low liquidity and erratic moves due to the year-end holiday season",
-    "Potential whipsaws given extremely oversold RSI levels that have not yet formed a reversal confirmation"
+    "Sudden sharp whipsaws due to year-end low liquidity",
+    "Spillover weakness from global tech sell-off"
   ]
 }
