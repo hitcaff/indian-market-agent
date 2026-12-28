@@ -1,0 +1,51 @@
+{
+  "session": "post_market",
+  "date": "2026-12-28",
+  "timestamp": "21:05 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Asian markets are showing notable weakness led by Nikkei (-1.10%) and Hang Seng (-1.38%), alongside negative closes in US index futures (Nasdaq down -0.71%). However, Gift Nifty holds a positive bias (+0.44%), decoupling slightly from regional tech/chip curbs sentiment, while crude oil eases to $79.67.",
+    "technical_analysis": "Nifty 50 closed at 25,390.65 with a weak RSI of 33.28 signaling underlying bearish momentum despite a neutral trend. Bank Nifty is technically overbought with an RSI at 78.6, trading near 63,391.75, which increases the probability of a mean reversion or consolidation phase.",
+    "options_analysis": "PCR stands neutral at 1.0 for both indices, indicating an equilibrium between put and call writers with no clear directional bias. Open interest distribution lacks extreme skew, pointing toward a range-bound opening.",
+    "sentiment_analysis": "FII and DII net flows are flat at \u20b90 Cr, indicating institutional caution following year-end positioning. Stock-specific action remains prominent in broker calls and defense/railway updates, but broad market participation lacks aggressive buying.",
+    "confluence_summary": "Conflicting signals between overbought Bank Nifty technicals and weak Nifty RSI, coupled with mixed global cues and a 60% system confidence level, validate the decision to stay on the sidelines. A disciplined 'NO TRADE' stance is warranted until clearer setup alignment emerges."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25239.25",
+      "25466.35"
+    ],
+    "invalidation": "Breakout above 25466 or breakdown below 25239 with volume expansion"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "0 - 0",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 60,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "63000",
+      "63800"
+    ],
+    "invalidation": "Cooling off of RSI from overbought zone accompanied by institutional flow confirmation"
+  },
+  "what_to_watch": [
+    "Gift Nifty movement against weak Asian market cues",
+    "FII/DII cash and derivative flow resumption post holiday lull",
+    "Bank Nifty behavior around the overbought RSI threshold"
+  ],
+  "risk_factors": [
+    "Spillover weakness from US tech/chip curbs hitting global risk sentiment",
+    "Volatility due to year-end low liquidity windows"
+  ]
+}
