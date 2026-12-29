@@ -1,51 +1,51 @@
 {
-  "session": "post_market",
-  "date": "2026-12-29",
-  "timestamp": "22:20 IST",
+  "session": "pre_market",
+  "date": "2026-12-30",
+  "timestamp": "00:48 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global markets are displaying a mixed tone with modest pullbacks across US index futures (Dow down 0.15%, Nasdaq down 0.19%) and Gift Nifty trading lower near 25,274. Asian peers are divergent as Nikkei gains 0.85% while Hang Seng slips 0.89%, providing no aggressive directional cues for the Indian opening.",
-    "technical_analysis": "Nifty closed at 25,274.85 down 0.46% with RSI at 32.13 leaning bearish, while Bank Nifty closed at 62,849.75 down 0.86% with RSI neutral at 54.53. Both indices remain in a ranging market regime with ATR% at 1.05% and trending indicators flat, suggesting potential chop within immediate support and resistance bands.",
-    "options_analysis": "PCR stands neutral at 1.0 for both indices, pointing toward an equilibrium between put and call writers. Max pain and strike-wise OI data indicate lack of extreme skew, reinforcing a range-bound expectation for the upcoming session.",
-    "sentiment_analysis": "FII and DII net flows are currently neutral at zero, keeping institutional momentum muted. News flow highlights year-end stock picks and brokerage targets (such as ICICI Securities on HDFC Bank), but lacks broad macro catalysts to shift retail or institutional sentiment aggressively.",
-    "confluence_summary": "With both indices in a ranging market regime, neutral PCR, and confidence scores sitting below the 65% execution threshold, staying sidelined is the optimal strategy. Traders should wait for a decisive breakout of the immediate support or resistance levels before committing capital."
+    "global_analysis": "Global markets are showing mixed cues with minor negative pressure in US futures, as Nasdaq drops 0.62% amid tech struggles like Nvidia, while Asian markets like Nikkei trade higher. Crude oil and gold have seen downward moves, reflecting cautious global risk appetite.",
+    "technical_analysis": "Nifty is consolidating around 25,274 with a weak RSI at 32.13 and neutral trend categorization in a ranging market regime. Bank Nifty trades near 62,849 with an RSI of 54.53, showing a lack of directional momentum and range-bound characteristics.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, pointing to balanced open interest distribution without any aggressive directional buildup. Max pain and option strike data reflect a standard consolidation expiry structure.",
+    "sentiment_analysis": "Institutional flows are neutral with zero net activity recorded for FIIs and DIIs. News flow highlights year-end stock specific action and brokerage recommendations rather than broad market catalysts.",
+    "confluence_summary": "Due to ranging market regimes, low confidence scores, and unfavorable risk-reward ratios on automated filters, patience is warranted. Both Nifty and Bank Nifty are recommended for 'NO TRADE' status until clear breakout or reversal patterns emerge."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 60,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25134.78",
-      "25421.93"
+      "25211 support",
+      "25499 resistance"
     ],
-    "invalidation": "Decisive breakout or breakdown of the 25134 - 25422 range with sustained volume."
+    "invalidation": "Breakout above 25500 or breakdown below 25033"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 60,
-    "risk_reward": "1:0",
+    "confidence_pct": 55,
+    "risk_reward": "1:0.71",
     "key_levels_to_watch": [
-      "62500",
-      "63200"
+      "62500 support",
+      "63200 resistance"
     ],
-    "invalidation": "Strong directional move outside the current consolidation zone."
+    "invalidation": "Strong hourly candle close outside the current consolidation range"
   },
   "what_to_watch": [
-    "Gift Nifty movement ahead of the European and domestic market opening.",
-    "FII and DII cash and derivatives flow data for fresh institutional positioning.",
-    "Price action around Nifty support at 25,134 and resistance at 25,422."
+    "FII and DII cash and derivative activity at market open",
+    "Opening price action relative to Nifty support at 25,211",
+    "US bond yields and global market direction updates"
   ],
   "risk_factors": [
-    "Choppy, range-bound price action leading to premium decay in options selling.",
-    "Sudden intraday spikes driven by global headline volatility."
+    "Choppy, range-bound price action leading to whipsaws",
+    "Low volume typical of year-end holiday seasons causing sudden fakeouts"
   ]
 }
