@@ -1,0 +1,51 @@
+{
+  "session": "mid_morning",
+  "date": "2026-12-30",
+  "timestamp": "12:28 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global indices present a mixed picture with modest gains in US futures (Nasdaq +0.41%, Dow +0.06%) and Asian markets like Hang Seng (+1.02%) outperforming, while Gift Nifty trades lower by 0.29%. Crude oil is down nearly 1% at $78.15, providing mild relief, but overall global cues lack strong directional momentum.",
+    "technical_analysis": "Nifty trades at 25,202.60 (-0.29%) right at its EMA9/EMA21 confluence, with an extremely oversold RSI of 20.27 suggesting potential exhaustion of the intraday fall. Bank Nifty is similarly range-bound at 62,680.35 with a neutral-to-bearish RSI of 36.39, showing a lack of impulsive trend characteristics under a ranging market regime.",
+    "options_analysis": "PCR stands exactly at 1.0, reflecting a balanced tug-of-war between option writers on both sides without clear dominance. Max pain and strike-specific OI data points are neutral, indicating consolidation within the current band.",
+    "sentiment_analysis": "Domestic institutional flows (FII/DII) are neutral at zero net change for the session, while news sentiment is mixed with profit-booking in blue-chips contrasting against long-term 2027 multibagger stock picks. Sensex and Nifty have faced sharp intraday swings from day's highs, creating choppy retail conditions.",
+    "confluence_summary": "Despite Nifty reaching deeply oversold RSI levels, the absence of directional confirmation, neutral PCR, and lack of trend strength (Trending: False) call for patience. Therefore, maintaining a NO TRADE stance is the most prudent strategy to avoid whipsaws in a ranging mid-morning market."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 35,
+    "risk_reward": "0:0",
+    "key_levels_to_watch": [
+      "25094",
+      "25403"
+    ],
+    "invalidation": "Breakout above 25403 or breakdown below 25094 with high volume."
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 35,
+    "risk_reward": "0:0",
+    "key_levels_to_watch": [
+      "62500",
+      "63000"
+    ],
+    "invalidation": "Decisive breach of current morning range boundaries."
+  },
+  "what_to_watch": [
+    "Recovery attempts from oversold RSI levels on Nifty",
+    "Intraday volatility and sharp reversals near day's range extremes",
+    "FII/DII flow updates during the afternoon session"
+  ],
+  "risk_factors": [
+    "False breakouts in a low-momentum ranging market regime",
+    "Choppy price action due to year-end positioning dynamics"
+  ]
+}
