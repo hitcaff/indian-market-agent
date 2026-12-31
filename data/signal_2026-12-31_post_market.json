@@ -1,15 +1,15 @@
 {
   "session": "post_market",
   "date": "2026-12-31",
-  "timestamp": "19:23 IST",
+  "timestamp": "22:20 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global markets present a mixed picture with Gift Nifty up 0.92% near 25,309 while Asian peers like Nikkei and Hang Seng show modest gains. US futures remain flat as markets wrap up a challenging year defined by rate hikes and AI concerns.",
-    "technical_analysis": "Both Nifty (25,309.90) and Bank Nifty (62,959.55) are trading in a ranging regime with neutral RSI readings around 52 and 49 respectively. Price action is tightly bound between immediate support and resistance levels without a clear directional breakout.",
-    "options_analysis": "The PCR stands at a neutral 1.0 for both indices, indicating equilibrium between put and call writers. With max pain and key option strikes showing flat distribution on a monthly expiry day, options data lacks directional bias.",
-    "sentiment_analysis": "FII and DII flows are flat/neutral for the session, while end-of-year market wrap-ups highlight a subdued 2026 return profile for headline indices. Broader sentiment remains cautious amidst lingering macro headwinds like oil shocks and high valuations.",
-    "confluence_summary": "Given that the session was a monthly expiry characterized by a ranging regime and neutral technicals, no high-probability directional setups emerged. Capital preservation is paramount following the expiry, keeping both indices on the sidelines."
+    "global_analysis": "Gift Nifty indicates a positive opening near 25,310 with modest gains (+0.92%), while Asian markets trade mixed-to-positive with Hang Seng up over 1%. US futures are flat as investors digest year-end tech and yield dynamics, providing a stable yet uninspiring global cue for the New Year session.",
+    "technical_analysis": "Nifty sits at 25,309.90 with RSI at 52.26, indicating a neutral consolidation regime with an ATR% of 1.18%. Bank Nifty is similarly range-bound at 62,959.55 with an RSI of 49.4, showing no clear directional breakout on daily charts.",
+    "options_analysis": "PCR stands at 1.0 for both indices, reflecting a balanced tug-of-war between bulls and bears. With monthly expiry volatility now settled, option metrics point towards a range-bound opening structure.",
+    "sentiment_analysis": "FII and DII net flows are neutral at \u20b90 Cr, and year-end sentiment is characterized by reflective sector reviews and preparation for 2027 catalysts. Headlines highlight structural shifts in pharma, smallcaps, and upcoming Q3 earnings preparations.",
+    "confluence_summary": "Given the ranging market regime, neutral technical oscillators, and lack of aggressive institutional positioning post-expiry, high-conviction directional trades are absent. Staying on the sidelines or waiting for a breakout past key resistance/support levels is prudent."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -20,10 +20,11 @@
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25133 (Support)",
-      "25398 (Resistance)"
+      "25,133 Support",
+      "25,398 Resistance",
+      "25,500 Psychological Breakout"
     ],
-    "invalidation": "Market breaks out of the 25133 - 25398 range with high volume"
+    "invalidation": "Market breaks decisively out of the 25,133 - 25,398 range with volume."
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -34,18 +35,18 @@
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "62500 (Support)",
-      "63200 (Resistance)"
+      "62,000 Support",
+      "63,500 Resistance"
     ],
-    "invalidation": "Bank Nifty breaks out of the current consolidation band"
+    "invalidation": "Bank Nifty clears the immediate consolidation channel on strong institutional volume."
   },
   "what_to_watch": [
-    "FII/DII cash and derivative flow data for the first trading sessions of 2027",
-    "Global crude oil price movements around $81/barrel",
-    "New series options open interest build-up on the first Friday of the year"
+    "FII/DII cash and derivatives data flow for January 1st session",
+    "Nifty sustainability above 25,300 for potential push towards 25,500",
+    "Global crude oil price movements and US bond yields"
   ],
   "risk_factors": [
-    "Post-monthly expiry volatility shifts",
-    "Uncertain global macro cues regarding Fed rate trajectory and oil shocks"
+    "Low liquidity and volume post-holiday/year-end season causing fake breakouts",
+    "Sudden headline-driven volatility from global geopolitical tensions"
   ]
 }
