@@ -1,0 +1,51 @@
+{
+  "session": "mid_morning",
+  "date": "2026-12-31",
+  "timestamp": "12:30 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Asian markets are showing minor positive traction led by Nikkei (+0.50%) and Hang Seng (+0.22%), while US index futures remain flat. Global cues are currently non-committal, offering no strong directional push to Indian equities.",
+    "technical_analysis": "Both Nifty (25,066.60) and Bank Nifty (62,352.85) are trading flat with RSI readings in deep oversold territory at 25.39 and 28.53 respectively. However, the ranging market regime and lack of trending momentum dictate caution despite the oversold indicators.",
+    "options_analysis": "PCR stands at 1.0 indicating a neutral stance with balanced writing on both call and put sides. Being a monthly expiry day (HIGH RISK DAY), intraday option decay and wild whipsaws near current strikes are highly probable.",
+    "sentiment_analysis": "FII and DII net flows are flat, and news flow is dominated by year-end reviews and fundamental stock picks for 2027 rather than intraday macro triggers. Sentiment remains cautious on the final trading day of the year.",
+    "confluence_summary": "Despite oversold RSI levels pointing to potential mean reversion, the combination of monthly expiry volatility, a ranging market regime, and neutral institutional flows warrants sitting on the sidelines. Preserving capital on a high-risk expiry day is the prudent approach."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25025.37",
+      "25127.57"
+    ],
+    "invalidation": "Breakout beyond daily range with high volume expansion"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 0,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "62000",
+      "62600"
+    ],
+    "invalidation": "Decisive directional breakout from morning consolidation zone"
+  },
+  "what_to_watch": [
+    "Monthly expiry volatility and sudden option premium decay (theta burn)",
+    "Price action around Nifty support (25,025) and resistance (25,127)",
+    "Final hour institutional volume shifts as the year wraps up"
+  ],
+  "risk_factors": [
+    "High risk day due to monthly derivatives expiry causing whipsaws",
+    "Low liquidity or sudden fake breakouts in a ranging market regime"
+  ]
+}
