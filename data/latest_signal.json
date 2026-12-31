@@ -1,52 +1,51 @@
 {
-  "session": "post_market",
-  "date": "2026-12-31",
-  "timestamp": "22:20 IST",
+  "session": "pre_market",
+  "date": "2027-01-01",
+  "timestamp": "00:40 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Gift Nifty indicates a positive opening near 25,310 with modest gains (+0.92%), while Asian markets trade mixed-to-positive with Hang Seng up over 1%. US futures are flat as investors digest year-end tech and yield dynamics, providing a stable yet uninspiring global cue for the New Year session.",
-    "technical_analysis": "Nifty sits at 25,309.90 with RSI at 52.26, indicating a neutral consolidation regime with an ATR% of 1.18%. Bank Nifty is similarly range-bound at 62,959.55 with an RSI of 49.4, showing no clear directional breakout on daily charts.",
-    "options_analysis": "PCR stands at 1.0 for both indices, reflecting a balanced tug-of-war between bulls and bears. With monthly expiry volatility now settled, option metrics point towards a range-bound opening structure.",
-    "sentiment_analysis": "FII and DII net flows are neutral at \u20b90 Cr, and year-end sentiment is characterized by reflective sector reviews and preparation for 2027 catalysts. Headlines highlight structural shifts in pharma, smallcaps, and upcoming Q3 earnings preparations.",
-    "confluence_summary": "Given the ranging market regime, neutral technical oscillators, and lack of aggressive institutional positioning post-expiry, high-conviction directional trades are absent. Staying on the sidelines or waiting for a breakout past key resistance/support levels is prudent."
+    "global_analysis": "Asian markets are showing mild positive traction led by Hang Seng (+1.23%) and Nikkei (+0.50%), while US futures remain relatively flat following late-year pressures. Crude oil is stable around $80.56, offering a neutral global macroeconomic backdrop without extreme shocks.",
+    "technical_analysis": "Both Nifty (25,309.90) and Bank Nifty (62,959.55) are trading flat with RSI readings hovering right near the neutral 50 mark (52.26 and 49.4 respectively). The market regime is explicitly categorized as ranging with an ATR% of 1.18%, reflecting lack of a clear directional breakout.",
+    "options_analysis": "PCR stands at 1.0 for both indices, pointing to a balanced options landscape with neither bulls nor bears holding a dominant open interest advantage. Max pain and strike data indicate range-bound expiration behavior without immediate directional triggers.",
+    "sentiment_analysis": "FII and DII flow data is currently neutral at \u20b90 Cr, aligning with a holiday-thinned or cautious start to the new year. Domestic stock-specific analyst calls (e.g., HDFC Bank, Bajaj Finance) provide localized pockets of strength, but broader macro sentiment lacks aggressive institutional backing.",
+    "confluence_summary": "With technicals showing sideways movement, PCR at neutral parity, and ranging market regimes across both indices, directional conviction is entirely absent. Therefore, the proposed NO TRADE stance is validated to avoid chop and false breakouts."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25,133 Support",
-      "25,398 Resistance",
-      "25,500 Psychological Breakout"
+      "24879.75",
+      "25409.35"
     ],
-    "invalidation": "Market breaks decisively out of the 25,133 - 25,398 range with volume."
+    "invalidation": "Clear breakout above resistance or breakdown below support with volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
-    "entry_zone": "0 - 0",
+    "entry_zone": "00000 - 00000",
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
     "confidence_pct": 0,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "62,000 Support",
-      "63,500 Resistance"
+      "62500",
+      "63500"
     ],
-    "invalidation": "Bank Nifty clears the immediate consolidation channel on strong institutional volume."
+    "invalidation": "Momentum expansion outside the current consolidation band"
   },
   "what_to_watch": [
-    "FII/DII cash and derivatives data flow for January 1st session",
-    "Nifty sustainability above 25,300 for potential push towards 25,500",
-    "Global crude oil price movements and US bond yields"
+    "Opening price action relative to previous close to spot early institutional bias",
+    "FII and DII cash and derivatives net positioning data as it updates",
+    "Intraday options chain shifts for sudden accumulation at 25400 CE or 25200 PE strikes"
   ],
   "risk_factors": [
-    "Low liquidity and volume post-holiday/year-end season causing fake breakouts",
-    "Sudden headline-driven volatility from global geopolitical tensions"
+    "Whipsaw movements typical of low-volume ranging sessions at the start of the year",
+    "Sudden intraday reversals triggered by global headline news"
   ]
 }
