@@ -1,15 +1,15 @@
 {
-  "session": "pre_market",
+  "session": "mid_morning",
   "date": "2027-01-01",
-  "timestamp": "00:40 IST",
+  "timestamp": "12:55 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Asian markets are showing mild positive traction led by Hang Seng (+1.23%) and Nikkei (+0.50%), while US futures remain relatively flat following late-year pressures. Crude oil is stable around $80.56, offering a neutral global macroeconomic backdrop without extreme shocks.",
-    "technical_analysis": "Both Nifty (25,309.90) and Bank Nifty (62,959.55) are trading flat with RSI readings hovering right near the neutral 50 mark (52.26 and 49.4 respectively). The market regime is explicitly categorized as ranging with an ATR% of 1.18%, reflecting lack of a clear directional breakout.",
-    "options_analysis": "PCR stands at 1.0 for both indices, pointing to a balanced options landscape with neither bulls nor bears holding a dominant open interest advantage. Max pain and strike data indicate range-bound expiration behavior without immediate directional triggers.",
-    "sentiment_analysis": "FII and DII flow data is currently neutral at \u20b90 Cr, aligning with a holiday-thinned or cautious start to the new year. Domestic stock-specific analyst calls (e.g., HDFC Bank, Bajaj Finance) provide localized pockets of strength, but broader macro sentiment lacks aggressive institutional backing.",
-    "confluence_summary": "With technicals showing sideways movement, PCR at neutral parity, and ranging market regimes across both indices, directional conviction is entirely absent. Therefore, the proposed NO TRADE stance is validated to avoid chop and false breakouts."
+    "global_analysis": "Global markets are displaying a very muted and range-bound posture with Gift Nifty up marginally by 0.09% and Asian indices like Nikkei and Hang Seng showing mild gains. US futures are flat as markets digest the start of the 2027 macroeconomic outlook without aggressive directional catalysts.",
+    "technical_analysis": "Nifty is trading flat at 25,333.40 right at its 9 and 21 EMAs with an RSI of 44.95, indicating lack of momentum in a ranging regime (ATR% at 1.14%). Bank Nifty is also flat at 62,959.80 with an oversold RSI of 29.33, yet lacks immediate follow-through price action or trend confirmation.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced writing between puts and calls without aggressive positioning skew. Max Pain and specific strike-wise open interest metrics indicate a standard expiry-like consolidation range.",
+    "sentiment_analysis": "FII and DII net flows are flat at \u20b90 Cr for the holiday-thinned session, providing no institutional backing for a directional breakout. News flow focuses heavily on long-term 2027 outlooks and stock-specific brokerage recommendations rather than macro surprises.",
+    "confluence_summary": "With both indices locked in a tight consolidation range, neutral PCR, flat institutional flows, and absent directional triggers, the market lacks the necessary confluence for a high-probability trade. Preserving capital during this mid-morning chop is the optimal strategy."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -17,13 +17,13 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 35,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "24879.75",
-      "25409.35"
+      "25398.9",
+      "25203.35"
     ],
-    "invalidation": "Clear breakout above resistance or breakdown below support with volume"
+    "invalidation": "Clean breakout above resistance or breakdown below support with volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -31,21 +31,21 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 0,
+    "confidence_pct": 30,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "62500",
-      "63500"
+      "62959.8",
+      "62500.0"
     ],
-    "invalidation": "Momentum expansion outside the current consolidation band"
+    "invalidation": "Decisive momentum expansion out of the current hourly range"
   },
   "what_to_watch": [
-    "Opening price action relative to previous close to spot early institutional bias",
-    "FII and DII cash and derivatives net positioning data as it updates",
-    "Intraday options chain shifts for sudden accumulation at 25400 CE or 25200 PE strikes"
+    "Breakout or breakdown of the current consolidation channel",
+    "Shift in option chain OI build-up post 1:30 PM",
+    "FII/DII intraday flow updates"
   ],
   "risk_factors": [
-    "Whipsaw movements typical of low-volume ranging sessions at the start of the year",
-    "Sudden intraday reversals triggered by global headline news"
+    "Whipsaws in a tight ranging market regime",
+    "False breakouts due to low holiday-season liquidity"
   ]
 }

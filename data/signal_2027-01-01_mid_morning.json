@@ -1,0 +1,51 @@
+{
+  "session": "mid_morning",
+  "date": "2027-01-01",
+  "timestamp": "12:55 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global markets are displaying a very muted and range-bound posture with Gift Nifty up marginally by 0.09% and Asian indices like Nikkei and Hang Seng showing mild gains. US futures are flat as markets digest the start of the 2027 macroeconomic outlook without aggressive directional catalysts.",
+    "technical_analysis": "Nifty is trading flat at 25,333.40 right at its 9 and 21 EMAs with an RSI of 44.95, indicating lack of momentum in a ranging regime (ATR% at 1.14%). Bank Nifty is also flat at 62,959.80 with an oversold RSI of 29.33, yet lacks immediate follow-through price action or trend confirmation.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced writing between puts and calls without aggressive positioning skew. Max Pain and specific strike-wise open interest metrics indicate a standard expiry-like consolidation range.",
+    "sentiment_analysis": "FII and DII net flows are flat at \u20b90 Cr for the holiday-thinned session, providing no institutional backing for a directional breakout. News flow focuses heavily on long-term 2027 outlooks and stock-specific brokerage recommendations rather than macro surprises.",
+    "confluence_summary": "With both indices locked in a tight consolidation range, neutral PCR, flat institutional flows, and absent directional triggers, the market lacks the necessary confluence for a high-probability trade. Preserving capital during this mid-morning chop is the optimal strategy."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 35,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25398.9",
+      "25203.35"
+    ],
+    "invalidation": "Clean breakout above resistance or breakdown below support with volume"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 30,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "62959.8",
+      "62500.0"
+    ],
+    "invalidation": "Decisive momentum expansion out of the current hourly range"
+  },
+  "what_to_watch": [
+    "Breakout or breakdown of the current consolidation channel",
+    "Shift in option chain OI build-up post 1:30 PM",
+    "FII/DII intraday flow updates"
+  ],
+  "risk_factors": [
+    "Whipsaws in a tight ranging market regime",
+    "False breakouts due to low holiday-season liquidity"
+  ]
+}
