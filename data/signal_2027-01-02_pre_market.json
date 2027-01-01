@@ -1,0 +1,51 @@
+{
+  "session": "pre_market",
+  "date": "2027-01-02",
+  "timestamp": "00:40 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Gift Nifty indicates a positive opening of around 0.78% near 25,275, tracking modest overnight gains across Asian peers like Nikkei (+0.50%) and Hang Seng (+0.22%). US futures remained flat with Wall Street closing its 2026 report card after a rocky finish, while crude oil holds steady around $80.64.",
+    "technical_analysis": "Nifty 50 trades neutral at 25,275.50 with a mild bearish RSI of 40.03, sandwiched between immediate supports at 25,185 and resistances at 25,386. Bank Nifty is similarly range-bound at 62,838 with an oversold RSI of 26.25, indicating potential for mean reversion but lacking strong directional momentum.",
+    "options_analysis": "PCR stands at 1.0 for both indices, reflecting a balanced distribution of open interest between bulls and bears. With flat options metrics and a ranging market regime (ATR% 1.15%), options data does not present an aggressive directional bias at the open.",
+    "sentiment_analysis": "FII and DII net flows are neutral at \u20b90 Cr to start the new year session. News flow is mixed, featuring SEBI nods for upcoming IPOs, brokerage target updates for HDFC Bank and Bajaj Finance, and macroeconomic concerns regarding US Treasury selloffs impacting domestic bond yields.",
+    "confluence_summary": "Despite a positive gap-up signal from Gift Nifty, technical indicators show ranging behavior with low momentum and flat options setups. Consequently, maintaining a 'NO TRADE' stance is prudent until price action establishes clear directional conviction near key support or resistance boundaries."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 40,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25185 (Support)",
+      "25386 (Resistance)"
+    ],
+    "invalidation": "Sustained breakout or breakdown outside the 25185-25386 range with high volume"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 40,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "62500 (Support)",
+      "63200 (Resistance)"
+    ],
+    "invalidation": "Strong momentum shift breaking out of the current consolidation band"
+  },
+  "what_to_watch": [
+    "Opening price action relative to Gift Nifty gap-up levels",
+    "FII and DII cash and derivatives trading activity as the session progresses",
+    "Sectoral rotation, particularly banking heavyweights like HDFC Bank"
+  ],
+  "risk_factors": [
+    "False breakout scenarios due to ranging market regime and low initial momentum",
+    "Spillover volatility from global bond yields and currency fluctuations"
+  ]
+}
