@@ -1,15 +1,15 @@
 {
-  "session": "mid_morning",
+  "session": "post_market",
   "date": "2027-01-01",
-  "timestamp": "12:55 IST",
+  "timestamp": "20:00 IST",
   "market_bias": "neutral",
   "bias_strength": "weak",
   "reasoning": {
-    "global_analysis": "Global markets are displaying a very muted and range-bound posture with Gift Nifty up marginally by 0.09% and Asian indices like Nikkei and Hang Seng showing mild gains. US futures are flat as markets digest the start of the 2027 macroeconomic outlook without aggressive directional catalysts.",
-    "technical_analysis": "Nifty is trading flat at 25,333.40 right at its 9 and 21 EMAs with an RSI of 44.95, indicating lack of momentum in a ranging regime (ATR% at 1.14%). Bank Nifty is also flat at 62,959.80 with an oversold RSI of 29.33, yet lacks immediate follow-through price action or trend confirmation.",
-    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced writing between puts and calls without aggressive positioning skew. Max Pain and specific strike-wise open interest metrics indicate a standard expiry-like consolidation range.",
-    "sentiment_analysis": "FII and DII net flows are flat at \u20b90 Cr for the holiday-thinned session, providing no institutional backing for a directional breakout. News flow focuses heavily on long-term 2027 outlooks and stock-specific brokerage recommendations rather than macro surprises.",
-    "confluence_summary": "With both indices locked in a tight consolidation range, neutral PCR, flat institutional flows, and absent directional triggers, the market lacks the necessary confluence for a high-probability trade. Preserving capital during this mid-morning chop is the optimal strategy."
+    "global_analysis": "Global markets present a mixed picture with Asian indices trading marginally positive while Wall Street closed out 2026 with a rocky finish. Crude oil hovering near elevated levels and a defensive start for the Indian Rupee exert minor macro headwinds.",
+    "technical_analysis": "Nifty is consolidating around 25,275 with a neutral RSI of 40.03, while Bank Nifty trades at 62,838 showing oversold conditions (RSI 26.25). Both indices remain range-bound with no clear trending momentum on the daily charts.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced writing between calls and puts. Absence of sharp directional bias in option chains points towards a continuation of range-bound price action.",
+    "sentiment_analysis": "FII and DII flow data is flat, while news flow highlights macro cautiousness due to oil prices and bond yields. Individual stock actions are mixed with brokerages favoring capex and defense themes for 2027.",
+    "confluence_summary": "Due to a lack of strong directional momentum, neutral technical indicators, and a ranging market regime, staying on the sidelines is the most prudent strategy for tomorrow's opening."
   },
   "nifty_trade": {
     "direction": "NO TRADE",
@@ -17,13 +17,13 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 35,
+    "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "25398.9",
-      "25203.35"
+      "25162 Support",
+      "25364 Resistance"
     ],
-    "invalidation": "Clean breakout above resistance or breakdown below support with volume"
+    "invalidation": "Breakout above 25364 or breakdown below 25162 with volume"
   },
   "banknifty_trade": {
     "direction": "NO TRADE",
@@ -31,21 +31,21 @@
     "stop_loss": 0,
     "target_1": 0,
     "target_2": 0,
-    "confidence_pct": 30,
+    "confidence_pct": 40,
     "risk_reward": "1:0",
     "key_levels_to_watch": [
-      "62959.8",
-      "62500.0"
+      "62500 Support",
+      "63200 Resistance"
     ],
-    "invalidation": "Decisive momentum expansion out of the current hourly range"
+    "invalidation": "Clear directional break of the current consolidation channel"
   },
   "what_to_watch": [
-    "Breakout or breakdown of the current consolidation channel",
-    "Shift in option chain OI build-up post 1:30 PM",
-    "FII/DII intraday flow updates"
+    "Crude oil price movements and their impact on the Rupee",
+    "FII/DII cash and derivatives flow data for the first trading sessions of 2027",
+    "Opening price action relative to key pivot supports and resistances"
   ],
   "risk_factors": [
-    "Whipsaws in a tight ranging market regime",
-    "False breakouts due to low holiday-season liquidity"
+    "Sudden intraday volatility due to global headline risks",
+    "Whipsaw movements typical of a ranging market regime"
   ]
 }

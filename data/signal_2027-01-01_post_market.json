@@ -1,0 +1,51 @@
+{
+  "session": "post_market",
+  "date": "2027-01-01",
+  "timestamp": "20:00 IST",
+  "market_bias": "neutral",
+  "bias_strength": "weak",
+  "reasoning": {
+    "global_analysis": "Global markets present a mixed picture with Asian indices trading marginally positive while Wall Street closed out 2026 with a rocky finish. Crude oil hovering near elevated levels and a defensive start for the Indian Rupee exert minor macro headwinds.",
+    "technical_analysis": "Nifty is consolidating around 25,275 with a neutral RSI of 40.03, while Bank Nifty trades at 62,838 showing oversold conditions (RSI 26.25). Both indices remain range-bound with no clear trending momentum on the daily charts.",
+    "options_analysis": "PCR stands at a neutral 1.0 for both indices, reflecting balanced writing between calls and puts. Absence of sharp directional bias in option chains points towards a continuation of range-bound price action.",
+    "sentiment_analysis": "FII and DII flow data is flat, while news flow highlights macro cautiousness due to oil prices and bond yields. Individual stock actions are mixed with brokerages favoring capex and defense themes for 2027.",
+    "confluence_summary": "Due to a lack of strong directional momentum, neutral technical indicators, and a ranging market regime, staying on the sidelines is the most prudent strategy for tomorrow's opening."
+  },
+  "nifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 40,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "25162 Support",
+      "25364 Resistance"
+    ],
+    "invalidation": "Breakout above 25364 or breakdown below 25162 with volume"
+  },
+  "banknifty_trade": {
+    "direction": "NO TRADE",
+    "entry_zone": "00000 - 00000",
+    "stop_loss": 0,
+    "target_1": 0,
+    "target_2": 0,
+    "confidence_pct": 40,
+    "risk_reward": "1:0",
+    "key_levels_to_watch": [
+      "62500 Support",
+      "63200 Resistance"
+    ],
+    "invalidation": "Clear directional break of the current consolidation channel"
+  },
+  "what_to_watch": [
+    "Crude oil price movements and their impact on the Rupee",
+    "FII/DII cash and derivatives flow data for the first trading sessions of 2027",
+    "Opening price action relative to key pivot supports and resistances"
+  ],
+  "risk_factors": [
+    "Sudden intraday volatility due to global headline risks",
+    "Whipsaw movements typical of a ranging market regime"
+  ]
+}
